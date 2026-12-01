@@ -67,6 +67,15 @@ const shareImage = image ?? `${FONT_BASE || SITE_URL}/og/site.png`;
         const t = localStorage.getItem("theme");
         if (t === "light" || t === "dark") document.documentElement.dataset.theme = t;
       } catch {}
+      // Some phone browsers in China (Huawei, vivo, OPPO; built on older Chrome)
+      // lack el.replaceChildren(), which the pin tray, 对比 and similar-fonts
+      // lists use. Add a stand-in that does the same thing: empty, then append.
+      if (!Element.prototype.replaceChildren) {
+        Element.prototype.replaceChildren = function () {
+          while (this.firstChild) this.removeChild(this.firstChild);
+          this.append.apply(this, arguments);
+        };
+      }
     </script>
     <!-- Open connections to the font servers early; saves a round trip on first font -->
     <link rel="preconnect" href="https://fonts.googleapis.com" />

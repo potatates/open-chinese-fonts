@@ -6,8 +6,15 @@ The short codes in brackets (like `efdfdf2`) are the matching git commits, for l
 
 ---
 
+## 1 Dec 2026
+- **Pinning works on older Android phones in China.** Built-in browsers on some Huawei, vivo and OPPO phones (based on older Chrome) lacked a feature the pin tray, 对比 and similar-fonts lists use, so pinning broke there (PostHog saw it on 5 visits). The site now adds a stand-in for that feature when it's missing.
+
 ## 26 Nov 2026
-- **Downloads work in mainland China for 10 more fonts.** Their 获取字体 button used to go to Google Fonts, which is blocked in China (14 of 17 clicks on it came from China). It now goes to the font's page on 猫啃网 (maoken.com), like our other 140 fonts. Fonts: 思源黑体, 思源宋体, 站酷快乐体, 站酷庆科黄油体, 站酷小薇体, 马善政毛笔楷书, 志莽行书, 流江毛草, 龙藏体, 霞鹜漫黑.
+- **Downloads work in mainland China for 10 more fonts.** Their 获取字体 button used to go to Google Fonts, which is blocked in China (14 of 17 clicks on it came from China). It now goes to the font's page on 猫啃网 (maoken.com), like our other 140 fonts. Fonts: 思源黑体, 思源宋体, 站酷快乐体, 站酷庆科黄油体, 站酷小薇体, 马善政毛笔楷书, 志莽行书, 流江毛草, 龙藏体, 霞鹜漫黑. (`76f87fd`)
+- **Header:** 关于 replaces 字体. The intro lines on the home, 风格, 对比 and 指南 pages are gone. (`b89c37a`)
+- **横竖对比 now counts reversed contrast** (fonts whose horizontals are thicker than verticals, like 寒蝉无机体), which changes some similar-font matches. (`b89c37a`)
+- **风格 cards drop their tags;** category captions show only designer and licence. (`d0aecf8`)
+- **Pin popup tidied:** 已钉选 n/4, 清空 and 收起 share one top row, and the 钉选的字体 label is gone. (`d0aecf8`, `1101038`)
 
 ## 24 Nov 2026
 - **Older browsers work again.** Some browsers in China (and Chrome older than v80) couldn't run the site's scripts on pages like /use/. The scripts are now written in older-style JavaScript they can read. (`5cc4a65`)
