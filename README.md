@@ -21,6 +21,8 @@ npm run dev      # then open http://localhost:4321
 | Path | What it is |
 | --- | --- |
 | `src/data/fonts.json` | The font catalog. **Add a font by adding an entry here.** |
+| `src/data/pinyin.json` | Pinyin of font names, so search understands "xiawu". **After adding fonts or names, run `swift scripts/make-pinyin.swift`** (macOS). |
+| `src/lib/search.ts` | Site search (home and 对比): symbols ignored, words matched separately, pinyin, style words like 草书 |
 | `src/lib/fonts.ts` | Types for the catalog, category and weight names, weight-filter logic |
 | `src/lib/fontLoader.ts` | Loads fonts in the browser, on demand |
 | `src/styles/tokens.css` | Design tokens: colors, type sizes, spacing (light + dark) |

@@ -415,7 +415,8 @@ import samples from "../data/samples.json";
 </style>
 
 <script>
-  import { fonts, categoryLabel, displayWeight, WEIGHT_NAMES, CATEGORIES, searchText, normalizeQuery } from "../lib/fonts";
+  import { fonts, categoryLabel, displayWeight, WEIGHT_NAMES, CATEGORIES } from "../lib/fonts";
+  import { findMatches, searchKeyOf } from "../lib/search";
   import { nearest } from "../lib/nudge";
   import { FEATURED } from "../lib/homeOrder";
   import { getPins, isFull, MAX_PINS, onPinsChange, setPins, setPinWeight, togglePin } from "../lib/pins";
@@ -425,6 +426,7 @@ import samples from "../data/samples.json";
   import samples from "../data/samples.json";
 
   const byId = new Map(fonts.map((f) => [f.id, f]));
+  const searchKeys = fonts.map(searchKeyOf); // what the 添加字体 search looks through
   const $ = <T extends Element>(sel: string) => document.querySelector<T>(sel)!;
   const text = $<HTMLTextAreaElement>("#cmp-text");
   const size = $<HTMLInputElement>("#c-size");
@@ -712,8 +714,9 @@ import samples from "../data/samples.json";
     suggestList.replaceChildren(...suggest.map(addButton));
 
     // Everything else: only when searching or 显示全部 is open
-    const q = normalizeQuery(addSearch.value);
-    const rest = fonts.filter((f) => !pinned.includes(f.id) && (!q || searchText(f).includes(q)));
+    const hits = findMatches(searchKeys, addSearch.value); // null: no search
+    const q = hits ? addSearch.value : "";
+    const rest = fonts.filter((f, i) => !pinned.includes(f.id) && (!hits || hits[i]));
     const open = showAll || q !== "";
     addAllList.hidden = !open;
     addAllToggle.hidden = q !== "";
@@ -774,8 +777,8 @@ import samples from "../data/samples.json";
     suggestList.querySelector<HTMLButtonElement>("button:not(:disabled)")?.focus();
   });
   const trackSearch = searchTracker("compare", () => {
-    const q = normalizeQuery(addSearch.value);
-    return fonts.filter((f) => searchText(f).includes(q)).length;
+    const hits = findMatches(searchKeys, addSearch.value);
+    return hits ? hits.filter(Boolean).length : fonts.length;
   });
   addSearch.addEventListener("input", (e) => {
     if ((e as InputEvent).isComposing) return; // wait for finished pinyin input

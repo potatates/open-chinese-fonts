@@ -6,6 +6,14 @@ The short codes in brackets (like `efdfdf2`) are the matching git commits, for l
 
 ---
 
+## 4 Dec 2026
+- **Search finds fonts more easily** (home page and 对比's 添加字体). PostHog showed people getting nothing for fonts we have. Now:
+  - symbols are ignored ("**寒蝉锦书宋**" finds 寒蝉锦书宋), and each word is matched separately ("思源黑体 / Noto Sans SC" finds 思源黑体);
+  - pinyin works, also mixed with Chinese ("xiawu", "霞鹜xin xihei" finds 霞鹜新晰黑);
+  - two fonts at once ("马善政和霞鹜漫黑" shows both);
+  - style words: 草书, 行书, 隶书, 篆书 / "zhuan shu", 仿宋 and more.
+- **Search results outside the 分类/字重 filters are shown, not hidden.** They appear under "其他：" below the results, so nobody has to clear their filters. When nothing matches inside the filters, a line says so above them ("当前分类或字重下没有符合「…」的字体。"), and the count reads e.g. "显示 1 款，其他 11 款".
+
 ## 1 Dec 2026
 - **Pinning works on older Android phones in China.** Built-in browsers on some Huawei, vivo and OPPO phones (based on older Chrome) lacked a feature the pin tray, 对比 and similar-fonts lists use, so pinning broke there (PostHog saw it on 5 visits). The site now adds a stand-in for that feature when it's missing.
 

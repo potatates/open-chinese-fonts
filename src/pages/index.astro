@@ -53,9 +53,16 @@ import { siteJsonLd, siteOrgJsonLd } from "../lib/seo";
     </ul>
 
     <div class="empty" data-empty hidden>
-      <p>没有符合条件的字体。</p>
+      <p data-empty-msg>没有符合条件的字体。</p>
       <button type="button" data-reset>清除筛选</button>
     </div>
+
+    <!-- Search matches that the 分类/字重 filters leave out, shown below
+         instead of hidden, so nobody has to clear their filters to find them -->
+    <section class="other" data-other hidden aria-labelledby="other-title">
+      <h2 class="other-title caption" id="other-title">其他：</h2>
+      <ul class="grid" data-other-grid></ul>
+    </section>
   </div>
   </div>
   <aside class="tray-column" aria-label="钉选的字体">
@@ -187,6 +194,23 @@ import { siteJsonLd, siteOrgJsonLd } from "../lib/seo";
     }
   }
 
+  .other {
+    padding-top: var(--space-5);
+    border-top: 1px solid var(--rule);
+  }
+  /* Right under the "nothing here" message: one divider is enough */
+  .empty:not([hidden]) + .other {
+    border-top: 0;
+    padding-top: 0;
+  }
+  .empty:has(+ .other:not([hidden])) {
+    padding-bottom: var(--space-3);
+  }
+  .other-title {
+    margin: 0 0 var(--space-4);
+    font-weight: normal;
+  }
+
   .empty {
     display: flex;
     flex-direction: column;
@@ -198,7 +222,8 @@ import { siteJsonLd, siteOrgJsonLd } from "../lib/seo";
 </style>
 
 <script>
-  import { fonts, displayWeight, fontSource, hasWeightIn, normalizeQuery, type WeightBucketId } from "../lib/fonts";
+  import { fonts, displayWeight, fontSource, hasWeightIn, type WeightBucketId } from "../lib/fonts";
+  import { findMatches, pinyinOfId } from "../lib/search";
   import { loadFont } from "../lib/fontLoader";
   import { setTrayText } from "../lib/pinTray";
   import { searchTracker, trackPreviewTyped } from "../lib/track";
@@ -211,6 +236,12 @@ import { siteJsonLd, siteOrgJsonLd } from "../lib/seo";
   const clearBtn = document.querySelector<HTMLButtonElement>("[data-clear]")!;
   const countEl = document.querySelector<HTMLElement>("[data-count]")!;
   const emptyEl = document.querySelector<HTMLElement>("[data-empty]")!;
+  const emptyMsg = emptyEl.querySelector<HTMLElement>("[data-empty-msg]")!;
+  const resetBtn = emptyEl.querySelector<HTMLButtonElement>("[data-reset]")!;
+  const grid = document.querySelector<HTMLElement>("[data-grid]")!;
+  const otherEl = document.querySelector<HTMLElement>("[data-other]")!;
+  const otherGrid = document.querySelector<HTMLElement>("[data-other-grid]")!;
+  const keys = cards.map((c) => ({ text: c.dataset.search!, py: pinyinOfId(c.dataset.id!) }));
 
   // ---- State, mirrored in the URL (?cat=kai&w=bold&t=你好) so views can be shared
   const params = new URLSearchParams(location.search);
@@ -307,7 +338,7 @@ import { siteJsonLd, siteOrgJsonLd } from "../lib/seo";
   }
 
   // Pressing a tag previews that weight/version on its own card.
-  document.querySelector("[data-grid]")!.addEventListener("click", (e) => {
+  document.querySelector(".results")!.addEventListener("click", (e) => {
     const tag = (e.target as Element).closest<HTMLButtonElement>(".tag");
     if (!tag) return;
     const card = tag.closest<HTMLElement>(".card")!;
@@ -343,18 +374,30 @@ import { siteJsonLd, siteOrgJsonLd } from "../lib/seo";
   // ---- Filtering
   function applyFilters() {
     let shown = 0;
-    for (const card of cards) {
+    let outsideFilters = 0; // search matches that the 分类/字重 filters hide
+    const hits = findMatches(keys, state.q); // null: no search
+    cards.forEach((card, i) => {
       const weights = card.dataset.weights!.split(" ").map(Number);
-      const q = normalizeQuery(state.q);
-      const ok =
-        (!q || card.dataset.search!.includes(q)) &&
+      const found = !hits || hits[i];
+      const inFilters =
         (!state.cat || card.dataset.categories!.split(" ").includes(state.cat)) &&
         (!state.w || hasWeightIn(weights, state.w));
-      card.hidden = !ok;
-      if (ok) shown++;
-    }
-    countEl.textContent = shown === cards.length ? `共 ${cards.length} 款` : `共 ${cards.length} 款，显示 ${shown} 款`;
+      const other = !!hits && found && !inFilters; // found, but outside the filters
+      card.hidden = !((found && inFilters) || other);
+      // Cards keep their home order: each goes back to the end of its list
+      (other ? otherGrid : grid).appendChild(card);
+      if (found && inFilters) shown++;
+      else if (other) outsideFilters++;
+    });
+    countEl.textContent =
+      (shown === cards.length ? `共 ${cards.length} 款` : `共 ${cards.length} 款，显示 ${shown} 款`) +
+      (outsideFilters ? `，其他 ${outsideFilters} 款` : "");
+    otherEl.hidden = !outsideFilters;
     emptyEl.hidden = shown > 0;
+    emptyMsg.textContent = outsideFilters
+      ? `当前分类或字重下没有符合「${state.q.trim()}」的字体。`
+      : "没有符合条件的字体。";
+    resetBtn.hidden = !!outsideFilters; // the matches are right below
   }
 
   form.addEventListener("change", () => {

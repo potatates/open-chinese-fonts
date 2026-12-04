@@ -174,7 +174,7 @@ export const LICENSES: Record<string, { name: string; summary: string; commercia
 /** Everything a name search can match, lower-cased, spaces removed
  *  (so "wenkai" finds "LXGW WenKai" and "思源" finds 思源黑体). */
 // Tags in Chinese too, so searching 可爱 or 毛笔 finds them
-const TAG_WORDS: Record<string, string> = { pixel: "像素 点阵", brush: "毛笔 书法", cute: "可爱", slanted: "斜体", pinyin: "拼音" };
+const TAG_WORDS: Record<string, string> = { pixel: "像素 点阵", brush: "毛笔 书法", cute: "可爱", slanted: "斜体", pinyin: "拼音", fangsong: "仿宋" };
 
 /** Fonts that draw above the line their own metrics declare (found with
  * similarity/scripts/specimens.py's ink check): they need room on top, or
@@ -200,4 +200,3 @@ export function searchText(font: FontEntry): string {
     .replace(/\s+/g, "");
 }
 
-export const normalizeQuery = (q: string) => q.toLowerCase().replace(/\s+/g, "");
