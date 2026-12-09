@@ -1,7 +1,8 @@
 ---
 // Side-by-side comparison of your pinned fonts (up to 4).
 // Everything here is drawn in the browser, because the pinned list lives
-// in the browser (localStorage). A shared link (?fonts=…) replaces the pins.
+// in the browser (localStorage). A shared link (?fonts=…) replaces the pins;
+// one from 相似字体 (?fonts=…&from=similar) is shown without touching them.
 import Base from "../layouts/Base.astro";
 import samples from "../data/samples.json";
 ---
@@ -419,7 +420,7 @@ import samples from "../data/samples.json";
   import { findMatches, searchKeyOf } from "../lib/search";
   import { nearest } from "../lib/nudge";
   import { FEATURED } from "../lib/homeOrder";
-  import { getPins, isFull, MAX_PINS, onPinsChange, setPins, setPinWeight, togglePin } from "../lib/pins";
+  import { borrowPins, getPins, isBorrowed, isFull, MAX_PINS, onPinsChange, setPins, setPinWeight, togglePin } from "../lib/pins";
   import { renderImage, downloadCanvas } from "../lib/shareImage";
   import { loadFont } from "../lib/fontLoader";
   import { searchTracker, trackPreviewTyped } from "../lib/track";
@@ -450,7 +451,7 @@ import samples from "../data/samples.json";
   const params = new URLSearchParams(location.search);
   const urlFonts = params.get("fonts");
   if (urlFonts) {
-    setPins(
+    (params.get("from") === "similar" ? borrowPins : setPins)(
       urlFonts.split(",").map((part) => {
         const [id, w] = part.split(":");
         const font = byId.get(id);
@@ -469,6 +470,7 @@ import samples from "../data/samples.json";
     const p = new URLSearchParams();
     const pins = getPins();
     if (pins.length) p.set("fonts", pins.map((x) => `${x.id}:${x.weight}`).join(","));
+    if (isBorrowed()) p.set("from", "similar"); // a reload still leaves the saved pins alone
     if (text.value.trim() && text.value !== samples[0].text) p.set("t", text.value);
     if (size.value !== size.defaultValue) p.set("size", size.value);
     if (lh.value !== lh.defaultValue) p.set("lh", lh.value);

@@ -28,6 +28,10 @@ function read(): Pin[] {
 }
 
 let pins: Pin[] = read();
+// "Borrowed": this page shows a list of its own (e.g. 对比 opened from 相似字体)
+// and must not overwrite the visitor's saved pins. Changes stay on this page.
+let borrowed = false;
+export const isBorrowed = () => borrowed;
 
 export function getPins(): Pin[] {
   return pins.map((p) => ({ ...p }));
@@ -36,12 +40,20 @@ export function getPins(): Pin[] {
 export function setPins(next: Pin[]) {
   const seen = new Set<string>();
   pins = next.filter((p) => known.has(p.id) && !seen.has(p.id) && seen.add(p.id)).slice(0, MAX_PINS);
-  try {
-    localStorage.setItem(KEY, JSON.stringify(pins));
-  } catch {
-    /* not saved, but still works for this page */
+  if (!borrowed) {
+    try {
+      localStorage.setItem(KEY, JSON.stringify(pins));
+    } catch {
+      /* not saved, but still works for this page */
+    }
   }
   window.dispatchEvent(new CustomEvent(EVENT));
+}
+
+/** Show this list on this page only; the saved pins stay as they are. */
+export function borrowPins(list: Pin[]) {
+  borrowed = true;
+  setPins(list);
 }
 
 export const isPinned = (id: string) => pins.some((p) => p.id === id);
@@ -70,7 +82,7 @@ export function onPinsChange(callback: () => void) {
   window.addEventListener(EVENT, callback);
   // Another tab changed the pins: reload them and notify
   window.addEventListener("storage", (e) => {
-    if (e.key !== KEY) return;
+    if (e.key !== KEY || borrowed) return;
     pins = read();
     callback();
   });

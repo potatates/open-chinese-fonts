@@ -6,6 +6,9 @@ The short codes in brackets (like `efdfdf2`) are the matching git commits, for l
 
 ---
 
+## 9 Dec 2026
+- **Compare straight from 相似字体.** Each similar font has a 对比 checkbox; tick up to 3, then 对比所选 opens them side by side with the font you're looking at. Your pinned fonts are left as they are (adding or removing fonts on that 对比 page doesn't change them). PostHog records it as compare_opened_from_similar.
+
 ## 4 Dec 2026
 - **Search finds fonts more easily** (home page and 对比's 添加字体). PostHog showed people getting nothing for fonts we have. Now:
   - symbols are ignored ("**寒蝉锦书宋**" finds 寒蝉锦书宋), and each word is matched separately ("思源黑体 / Noto Sans SC" finds 思源黑体);
