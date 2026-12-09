@@ -6827,5 +6827,2319 @@
         "400": "/fonts/dingtalk-jinbu/400/result.css"
       }
     }
+  },
+  {
+    "id": "swei-dart-sans",
+    "name": { "zh": "狮尾飞镖黑体", "en": "Swei Dart Sans" },
+    "category": "hei",
+    "alsoIn": ["display"],
+    "tags": [],
+    "weights": [300, 400, 700],
+    "variants": [],
+    "designer": "max32002（姚俊宇）",
+    "foundry": null,
+    "year": 2020,
+    "license": { "id": "OFL-1.1", "url": "https://github.com/max32002/swei-dart-sans" },
+    "source": {
+      "homepage": "https://github.com/max32002/swei-dart-sans",
+      "download": "https://github.com/max32002/swei-dart-sans"
+    },
+    "webfont": {
+      "provider": "css",
+      "family": "Swei Dart Sans",
+      "css": {
+        "300": "/fonts/swei-dart-sans/300/result.css",
+        "400": "/fonts/swei-dart-sans/400/result.css",
+        "700": "/fonts/swei-dart-sans/700/result.css"
+      }
+    }
+  },
+  {
+    "id": "nyan-block",
+    "name": { "zh": "喵块体", "en": "NyanBlockFont" },
+    "category": "display",
+    "alsoIn": [],
+    "tags": [],
+    "weights": [300],
+    "variants": [],
+    "designer": "喵可酱QAQ（MCNeko-Forum）",
+    "foundry": null,
+    "year": 2026,
+    "license": { "id": "OFL-1.1", "url": "https://github.com/MCNeko-Forum/NyanBlockFont" },
+    "source": {
+      "homepage": "https://github.com/MCNeko-Forum/NyanBlockFont",
+      "download": "https://github.com/MCNeko-Forum/NyanBlockFont/releases"
+    },
+    "webfont": {
+      "provider": "css",
+      "family": "NyanBlockFont",
+      "css": {
+        "300": "/fonts/nyan-block/300/result.css"
+      }
+    }
+  },
+  {
+    "id": "jinzishe-zhenhao",
+    "name": { "zh": "金字社真好体", "en": "Jinzishe Zhenhao" },
+    "category": "display",
+    "alsoIn": ["hei"],
+    "tags": [],
+    "weights": [700],
+    "variants": [],
+    "designer": "金留庆",
+    "foundry": null,
+    "year": 2023,
+    "license": { "id": "OFL-1.1", "url": "https://gitee.com/wangh53985/typeface_open_font" },
+    "source": {
+      "homepage": "https://gitee.com/wangh53985/typeface_open_font",
+      "download": "https://gitee.com/wangh53985/typeface_open_font"
+    },
+    "webfont": {
+      "provider": "css",
+      "family": "Jinzishe Zhenhao",
+      "css": {
+        "700": "/fonts/jinzishe-zhenhao/700/result.css"
+      }
+    }
+  },
+  {
+    "id": "jinzishe-dezheng",
+    "name": { "zh": "金字社得正体", "en": "Jinzishe Dezheng" },
+    "category": "hei",
+    "alsoIn": ["display"],
+    "tags": [],
+    "weights": [400],
+    "variants": [],
+    "designer": "金留庆",
+    "foundry": null,
+    "year": 2023,
+    "license": { "id": "OFL-1.1", "url": "https://gitee.com/wangh53985/typeface_open_font" },
+    "source": {
+      "homepage": "https://gitee.com/wangh53985/typeface_open_font",
+      "download": "https://gitee.com/wangh53985/typeface_open_font"
+    },
+    "webfont": {
+      "provider": "css",
+      "family": "Jinzishe Dezheng",
+      "css": {
+        "400": "/fonts/jinzishe-dezheng/400/result.css"
+      }
+    }
+  },
+  {
+    "id": "jinzishe-bianzheng",
+    "name": { "zh": "金字社扁正体", "en": "Jinzishe Bianzheng" },
+    "category": "display",
+    "alsoIn": [],
+    "tags": [],
+    "weights": [400],
+    "variants": [],
+    "designer": "金留庆",
+    "foundry": null,
+    "year": 2023,
+    "license": { "id": "OFL-1.1", "url": "https://gitee.com/wangh53985/typeface_open_font" },
+    "source": {
+      "homepage": "https://gitee.com/wangh53985/typeface_open_font",
+      "download": "https://gitee.com/wangh53985/typeface_open_font"
+    },
+    "webfont": {
+      "provider": "css",
+      "family": "Jinzishe Bianzheng",
+      "css": {
+        "400": "/fonts/jinzishe-bianzheng/400/result.css"
+      }
+    }
+  },
+  {
+    "id": "shanggu-sans",
+    "name": { "zh": "尙古黑体", "en": "Shanggu Sans" },
+    "category": "hei",
+    "alsoIn": [],
+    "tags": [],
+    "weights": [300, 400, 700],
+    "variants": [],
+    "designer": "GuiWonder",
+    "foundry": null,
+    "year": 2024,
+    "license": { "id": "OFL-1.1", "url": "https://github.com/GuiWonder/Shanggu" },
+    "source": {
+      "homepage": "https://github.com/GuiWonder/Shanggu",
+      "download": "https://github.com/GuiWonder/Shanggu/releases"
+    },
+    "webfont": {
+      "provider": "css",
+      "family": "Shanggu Sans",
+      "css": {
+        "300": "/fonts/shanggu-sans/300/result.css",
+        "400": "/fonts/shanggu-sans/400/result.css",
+        "700": "/fonts/shanggu-sans/700/result.css"
+      }
+    }
+  },
+  {
+    "id": "shanggu-serif",
+    "name": { "zh": "尙古明体", "en": "Shanggu Serif" },
+    "category": "song",
+    "alsoIn": [],
+    "tags": [],
+    "weights": [300, 400, 700],
+    "variants": [],
+    "designer": "GuiWonder",
+    "foundry": null,
+    "year": 2024,
+    "license": { "id": "OFL-1.1", "url": "https://github.com/GuiWonder/Shanggu" },
+    "source": {
+      "homepage": "https://github.com/GuiWonder/Shanggu",
+      "download": "https://github.com/GuiWonder/Shanggu/releases"
+    },
+    "webfont": {
+      "provider": "css",
+      "family": "Shanggu Serif",
+      "css": {
+        "300": "/fonts/shanggu-serif/300/result.css",
+        "400": "/fonts/shanggu-serif/400/result.css",
+        "700": "/fonts/shanggu-serif/700/result.css"
+      }
+    }
+  },
+  {
+    "id": "genyo-gothic",
+    "name": { "zh": "源样黑体", "en": "GenYoGothic" },
+    "category": "hei",
+    "alsoIn": [],
+    "tags": [],
+    "weights": [300, 400, 700],
+    "variants": [],
+    "designer": "But Ko（ButTaiwan）",
+    "foundry": null,
+    "year": 2017,
+    "license": { "id": "OFL-1.1", "url": "https://github.com/ButTaiwan/genyog-font" },
+    "source": {
+      "homepage": "https://github.com/ButTaiwan/genyog-font",
+      "download": "https://github.com/ButTaiwan/genyog-font/releases"
+    },
+    "webfont": {
+      "provider": "css",
+      "family": "GenYoGothic",
+      "css": {
+        "300": "/fonts/genyo-gothic/300/result.css",
+        "400": "/fonts/genyo-gothic/400/result.css",
+        "700": "/fonts/genyo-gothic/700/result.css"
+      }
+    }
+  },
+  {
+    "id": "genyo-min",
+    "name": { "zh": "源样明体", "en": "GenYoMin" },
+    "category": "song",
+    "alsoIn": [],
+    "tags": [],
+    "weights": [300, 400, 700],
+    "variants": [],
+    "designer": "But Ko（ButTaiwan）",
+    "foundry": null,
+    "year": 2017,
+    "license": { "id": "OFL-1.1", "url": "https://github.com/ButTaiwan/genyo-font" },
+    "source": {
+      "homepage": "https://github.com/ButTaiwan/genyo-font",
+      "download": "https://github.com/ButTaiwan/genyo-font/releases"
+    },
+    "webfont": {
+      "provider": "css",
+      "family": "GenYoMin",
+      "css": {
+        "300": "/fonts/genyo-min/300/result.css",
+        "400": "/fonts/genyo-min/400/result.css",
+        "700": "/fonts/genyo-min/700/result.css"
+      }
+    }
+  },
+  {
+    "id": "shanwei-zhouhei-16",
+    "name": { "zh": "扇尾胄黑 16", "en": "ShanWeiZhouHei 16" },
+    "category": "display",
+    "alsoIn": ["hei"],
+    "tags": ["pixel"],
+    "weights": [400],
+    "variants": [],
+    "designer": "yzdnn",
+    "foundry": null,
+    "year": 2026,
+    "license": { "id": "OFL-1.1", "url": "https://github.com/yzdnn/ShanWeiZhouHei-16" },
+    "source": {
+      "homepage": "https://github.com/yzdnn/ShanWeiZhouHei-16",
+      "download": "https://github.com/yzdnn/ShanWeiZhouHei-16/releases"
+    },
+    "webfont": {
+      "provider": "css",
+      "family": "ZX shanwei-zhouhei-16",
+      "css": {
+        "400": "/fonts/shanwei-zhouhei-16/400/result.css"
+      }
+    }
+  },
+  {
+    "id": "vonwaon-bitmap",
+    "name": { "zh": "凤凰点阵体", "en": "Vonwaon Bitmap" },
+    "category": "display",
+    "alsoIn": [],
+    "tags": ["pixel"],
+    "weights": [400],
+    "variants": [],
+    "designer": "Haoyu Qiu（timothyqiu）",
+    "foundry": null,
+    "year": 2022,
+    "license": { "id": "CC0-1.0", "url": "https://timothyqiu.itch.io/vonwaon-bitmap" },
+    "source": {
+      "homepage": "https://timothyqiu.itch.io/vonwaon-bitmap",
+      "download": "https://timothyqiu.itch.io/vonwaon-bitmap"
+    },
+    "webfont": {
+      "provider": "css",
+      "family": "Vonwaon Bitmap",
+      "css": {
+        "400": "/fonts/vonwaon-bitmap/400/result.css"
+      }
+    }
+  },
+  {
+    "id": "lantern-ming",
+    "name": { "zh": "上元明朝", "en": "LanternMing" },
+    "category": "song",
+    "alsoIn": [],
+    "tags": [],
+    "weights": [400],
+    "variants": [],
+    "designer": "GuiWonder",
+    "foundry": null,
+    "year": 2023,
+    "license": { "id": "GlyphWiki", "url": "https://github.com/GuiWonder/LanternMing" },
+    "source": {
+      "homepage": "https://github.com/GuiWonder/LanternMing",
+      "download": "https://github.com/GuiWonder/LanternMing/releases"
+    },
+    "webfont": {
+      "provider": "css",
+      "family": "LanternMing",
+      "css": {
+        "400": "/fonts/lantern-ming/400/result.css"
+      }
+    }
+  },
+  {
+    "id": "huaying-mincho",
+    "name": { "zh": "华英明朝", "en": "Huaying Mincho" },
+    "category": "song",
+    "alsoIn": [],
+    "tags": [],
+    "weights": [400],
+    "variants": [],
+    "designer": "GuiWonder",
+    "foundry": null,
+    "year": 2022,
+    "license": { "id": "IPA", "url": "https://opensource.org/license/ipafont-html" },
+    "source": {
+      "homepage": "https://github.com/GuiWonder/HuayingMincho",
+      "download": "https://github.com/GuiWonder/HuayingMincho/releases"
+    },
+    "webfont": {
+      "provider": "css",
+      "family": "ZX huaying-mincho",
+      "css": {
+        "400": "/fonts/huaying-mincho/400/result.css"
+      }
+    }
+  },
+  {
+    "id": "dream-han-serif",
+    "name": { "zh": "梦源宋体", "en": "Dream Han Serif" },
+    "category": "song",
+    "alsoIn": [],
+    "tags": [],
+    "weights": [400],
+    "variants": [],
+    "designer": "梦回琼华（Pal3love）",
+    "foundry": null,
+    "year": 2022,
+    "license": { "id": "OFL-1.1", "url": "https://github.com/Pal3love/dream-han-cjk" },
+    "source": {
+      "homepage": "https://github.com/Pal3love/dream-han-cjk",
+      "download": "https://github.com/Pal3love/dream-han-cjk/releases"
+    },
+    "webfont": {
+      "provider": "css",
+      "family": "Dream Han Serif",
+      "css": {
+        "400": "/fonts/dream-han-serif/400/result.css"
+      }
+    }
+  },
+  {
+    "id": "xinyugong-ziyou-song",
+    "name": { "zh": "新愚公自由宋", "en": "XinYuGong ZiYou Song" },
+    "category": "song",
+    "alsoIn": [],
+    "tags": ["slanted"],
+    "weights": [400],
+    "variants": [],
+    "designer": "新愚公",
+    "foundry": null,
+    "year": 2020,
+    "license": { "id": "OFL-1.1", "url": "https://openfontlicense.org" },
+    "source": {
+      "homepage": "https://www.maoken.com/freefonts/7628.html",
+      "download": "https://www.maoken.com/freefonts/7628.html"
+    },
+    "webfont": {
+      "provider": "css",
+      "family": "XinYuGong ZiYou Song",
+      "css": {
+        "400": "/fonts/xinyugong-ziyou-song/400/result.css"
+      }
+    }
+  },
+  {
+    "id": "dream-han-sans",
+    "name": { "zh": "梦源黑体", "en": "Dream Han Sans" },
+    "category": "hei",
+    "alsoIn": [],
+    "tags": [],
+    "weights": [400],
+    "variants": [],
+    "designer": "梦回琼华（Pal3love）",
+    "foundry": null,
+    "year": 2022,
+    "license": { "id": "OFL-1.1", "url": "https://github.com/Pal3love/dream-han-cjk" },
+    "source": {
+      "homepage": "https://github.com/Pal3love/dream-han-cjk",
+      "download": "https://github.com/Pal3love/dream-han-cjk/releases"
+    },
+    "webfont": {
+      "provider": "css",
+      "family": "Dream Han Sans",
+      "css": {
+        "400": "/fonts/dream-han-sans/400/result.css"
+      }
+    }
+  },
+  {
+    "id": "judou-sans",
+    "name": { "zh": "句读黑体", "en": "Judou Sans" },
+    "category": "hei",
+    "alsoIn": [],
+    "tags": [],
+    "weights": [400],
+    "variants": [],
+    "designer": "句读生态（JudouEco）",
+    "foundry": null,
+    "year": 2022,
+    "license": { "id": "OFL-1.1", "url": "https://github.com/JudouEco/JudouSans" },
+    "source": {
+      "homepage": "https://github.com/JudouEco/JudouSans",
+      "download": "https://github.com/JudouEco/JudouSans/releases"
+    },
+    "webfont": {
+      "provider": "css",
+      "family": "Judou Sans",
+      "css": {
+        "400": "/fonts/judou-sans/400/result.css"
+      }
+    }
+  },
+  {
+    "id": "shanggu-mono",
+    "name": { "zh": "尙古等宽", "en": "Shanggu Mono" },
+    "category": "hei",
+    "alsoIn": [],
+    "tags": [],
+    "weights": [400],
+    "variants": [],
+    "designer": "GuiWonder",
+    "foundry": null,
+    "year": 2022,
+    "license": { "id": "OFL-1.1", "url": "https://github.com/GuiWonder/Shanggu" },
+    "source": {
+      "homepage": "https://github.com/GuiWonder/Shanggu",
+      "download": "https://github.com/GuiWonder/Shanggu/releases"
+    },
+    "webfont": {
+      "provider": "css",
+      "family": "Shanggu Mono",
+      "css": {
+        "400": "/fonts/shanggu-mono/400/result.css"
+      }
+    }
+  },
+  {
+    "id": "sarasa-gothic",
+    "name": { "zh": "更纱黑体", "en": "Sarasa Gothic" },
+    "category": "hei",
+    "alsoIn": [],
+    "tags": [],
+    "weights": [400],
+    "variants": [],
+    "designer": "Belleve Invis",
+    "foundry": null,
+    "year": 2018,
+    "license": { "id": "OFL-1.1", "url": "https://github.com/be5invis/Sarasa-Gothic" },
+    "source": {
+      "homepage": "https://github.com/be5invis/Sarasa-Gothic",
+      "download": "https://github.com/be5invis/Sarasa-Gothic/releases"
+    },
+    "webfont": {
+      "provider": "css",
+      "family": "Sarasa Gothic",
+      "css": {
+        "400": "/fonts/sarasa-gothic/400/result.css"
+      }
+    }
+  },
+  {
+    "id": "milky-han-mono",
+    "name": { "zh": "星汉等宽", "en": "Milky Han Mono" },
+    "category": "hei",
+    "alsoIn": [],
+    "tags": [],
+    "weights": [400],
+    "variants": [],
+    "designer": "Milky Han",
+    "foundry": null,
+    "year": 2020,
+    "license": { "id": "OFL-1.1", "url": "https://github.com/milky-han/mhm" },
+    "source": {
+      "homepage": "https://github.com/milky-han/mhm",
+      "download": "https://github.com/milky-han/mhm/releases"
+    },
+    "webfont": {
+      "provider": "css",
+      "family": "Milky Han Mono",
+      "css": {
+        "400": "/fonts/milky-han-mono/400/result.css"
+      }
+    }
+  },
+  {
+    "id": "jiangcheng-hei",
+    "name": { "zh": "江城黑体", "en": "JiangCheng HeiTi" },
+    "category": "hei",
+    "alsoIn": [],
+    "tags": [],
+    "weights": [400],
+    "variants": [],
+    "designer": "刘鹏",
+    "foundry": null,
+    "year": 2020,
+    "license": { "id": "OFL-1.1", "url": "https://openfontlicense.org" },
+    "source": {
+      "homepage": "https://www.maoken.com/freefonts/5275.html",
+      "download": "https://www.maoken.com/freefonts/5275.html"
+    },
+    "webfont": {
+      "provider": "css",
+      "family": "JiangCheng HeiTi",
+      "css": {
+        "400": "/fonts/jiangcheng-hei/400/result.css"
+      }
+    }
+  },
+  {
+    "id": "nowar-sans",
+    "name": { "zh": "有爱黑体", "en": "Nowar Sans" },
+    "category": "hei",
+    "alsoIn": [],
+    "tags": [],
+    "weights": [400],
+    "variants": [],
+    "designer": "Cyano Hao",
+    "foundry": null,
+    "year": 2019,
+    "license": { "id": "OFL-1.1", "url": "https://github.com/nowar-fonts/Nowar-Sans" },
+    "source": {
+      "homepage": "https://github.com/nowar-fonts/Nowar-Sans",
+      "download": "https://github.com/nowar-fonts/Nowar-Sans/releases"
+    },
+    "webfont": {
+      "provider": "css",
+      "family": "ZX nowar-sans",
+      "css": {
+        "400": "/fonts/nowar-sans/400/result.css"
+      }
+    }
+  },
+  {
+    "id": "nowar-neo-sans",
+    "name": { "zh": "有爱新黑", "en": "Nowar Neo Sans" },
+    "category": "hei",
+    "alsoIn": [],
+    "tags": [],
+    "weights": [400],
+    "variants": [],
+    "designer": "Cyano Hao",
+    "foundry": null,
+    "year": 2020,
+    "license": { "id": "OFL-1.1", "url": "https://github.com/nowar-fonts/Nowar-Neo-Sans" },
+    "source": {
+      "homepage": "https://github.com/nowar-fonts/Nowar-Neo-Sans",
+      "download": "https://github.com/nowar-fonts/Nowar-Neo-Sans/releases"
+    },
+    "webfont": {
+      "provider": "css",
+      "family": "ZX nowar-neo-sans",
+      "css": {
+        "400": "/fonts/nowar-neo-sans/400/result.css"
+      }
+    }
+  },
+  {
+    "id": "nowar-cnc",
+    "name": { "zh": "有爱锐方", "en": "Nowar C²" },
+    "category": "hei",
+    "alsoIn": [],
+    "tags": [],
+    "weights": [400],
+    "variants": [],
+    "designer": "Cyano Hao",
+    "foundry": null,
+    "year": 2019,
+    "license": { "id": "OFL-1.1", "url": "https://github.com/nowar-fonts/Nowar-CnC" },
+    "source": {
+      "homepage": "https://github.com/nowar-fonts/Nowar-CnC",
+      "download": "https://github.com/nowar-fonts/Nowar-CnC/releases"
+    },
+    "webfont": {
+      "provider": "css",
+      "family": "ZX nowar-cnc",
+      "css": {
+        "400": "/fonts/nowar-cnc/400/result.css"
+      }
+    }
+  },
+  {
+    "id": "dinglie-huoban",
+    "name": { "zh": "鼎猎伙伴体", "en": "Dinglie Huoban" },
+    "category": "hei",
+    "alsoIn": ["display"],
+    "tags": [],
+    "weights": [400],
+    "variants": [],
+    "designer": "鼎猎咨询",
+    "foundry": null,
+    "year": 2024,
+    "license": { "id": "Author-Free", "url": "https://www.maoken.com/freefonts/24554.html" },
+    "source": {
+      "homepage": "https://www.maoken.com/freefonts/24554.html",
+      "download": "https://www.maoken.com/freefonts/24554.html"
+    },
+    "webfont": {
+      "provider": "css",
+      "family": "Dinglie Huoban",
+      "css": {
+        "400": "/fonts/dinglie-huoban/400/result.css"
+      }
+    }
+  },
+  {
+    "id": "dinglie-nuoyan",
+    "name": { "zh": "鼎猎诺言体", "en": "Dinglie Nuoyan" },
+    "category": "hei",
+    "alsoIn": ["display"],
+    "tags": [],
+    "weights": [400],
+    "variants": [],
+    "designer": "鼎猎咨询",
+    "foundry": null,
+    "year": 2025,
+    "license": { "id": "Author-Free", "url": "https://www.maoken.com/freefonts/25421.html" },
+    "source": {
+      "homepage": "https://www.maoken.com/freefonts/25421.html",
+      "download": "https://www.maoken.com/freefonts/25421.html"
+    },
+    "webfont": {
+      "provider": "css",
+      "family": "Dinglie Nuoyan",
+      "css": {
+        "400": "/fonts/dinglie-nuoyan/400/result.css"
+      }
+    }
+  },
+  {
+    "id": "shanggu-round",
+    "name": { "zh": "尙古圆体", "en": "Shanggu Round" },
+    "category": "rounded",
+    "alsoIn": [],
+    "tags": [],
+    "weights": [400],
+    "variants": [],
+    "designer": "GuiWonder",
+    "foundry": null,
+    "year": 2022,
+    "license": { "id": "OFL-1.1", "url": "https://github.com/GuiWonder/Shanggu" },
+    "source": {
+      "homepage": "https://github.com/GuiWonder/Shanggu",
+      "download": "https://github.com/GuiWonder/Shanggu/releases"
+    },
+    "webfont": {
+      "provider": "css",
+      "family": "Shanggu Round",
+      "css": {
+        "400": "/fonts/shanggu-round/400/result.css"
+      }
+    }
+  },
+  {
+    "id": "nowar-rounded",
+    "name": { "zh": "有爱圆体", "en": "Nowar Rounded" },
+    "category": "rounded",
+    "alsoIn": [],
+    "tags": [],
+    "weights": [400],
+    "variants": [],
+    "designer": "Cyano Hao",
+    "foundry": null,
+    "year": 2019,
+    "license": { "id": "OFL-1.1", "url": "https://github.com/nowar-fonts/Nowar-Rounded" },
+    "source": {
+      "homepage": "https://github.com/nowar-fonts/Nowar-Rounded",
+      "download": "https://github.com/nowar-fonts/Nowar-Rounded/releases"
+    },
+    "webfont": {
+      "provider": "css",
+      "family": "ZX nowar-rounded",
+      "css": {
+        "400": "/fonts/nowar-rounded/400/result.css"
+      }
+    }
+  },
+  {
+    "id": "moonstars-kai",
+    "name": { "zh": "月星楷", "en": "MoonStarsKai" },
+    "category": "kai",
+    "alsoIn": [],
+    "tags": [],
+    "weights": [400],
+    "variants": [],
+    "designer": "GuiWonder",
+    "foundry": null,
+    "year": 2023,
+    "license": { "id": "OFL-1.1", "url": "https://github.com/GuiWonder/MoonStarsKai" },
+    "source": {
+      "homepage": "https://github.com/GuiWonder/MoonStarsKai",
+      "download": "https://github.com/GuiWonder/MoonStarsKai/releases"
+    },
+    "webfont": {
+      "provider": "css",
+      "family": "MoonStarsKai",
+      "css": {
+        "400": "/fonts/moonstars-kai/400/result.css"
+      }
+    }
+  },
+  {
+    "id": "goosequill-kai",
+    "name": { "zh": "鹅管楷", "en": "Goosequill Kai" },
+    "category": "kai",
+    "alsoIn": [],
+    "tags": [],
+    "weights": [400],
+    "variants": [],
+    "designer": "ickb2u",
+    "foundry": null,
+    "year": 2026,
+    "license": { "id": "Arphic-1999", "url": "https://www.freedesktop.org/wiki/Arphic_Public_License/" },
+    "source": {
+      "homepage": "https://github.com/ickb2u/GoosequillKai",
+      "download": "https://github.com/ickb2u/GoosequillKai/releases"
+    },
+    "webfont": {
+      "provider": "css",
+      "family": "Goosequill Kai",
+      "css": {
+        "400": "/fonts/goosequill-kai/400/result.css"
+      }
+    }
+  },
+  {
+    "id": "guange-kai",
+    "name": { "zh": "馆阁楷", "en": "GuanGe Kai" },
+    "category": "kai",
+    "alsoIn": [],
+    "tags": ["brush"],
+    "weights": [400],
+    "variants": [],
+    "designer": "wainshine",
+    "foundry": null,
+    "year": 2026,
+    "license": { "id": "OFL-1.1", "url": "https://github.com/wainshine/guangeti" },
+    "source": {
+      "homepage": "https://github.com/wainshine/guangeti",
+      "download": "https://github.com/wainshine/guangeti/releases"
+    },
+    "webfont": {
+      "provider": "css",
+      "family": "GuanGe Kai",
+      "css": {
+        "400": "/fonts/guange-kai/400/result.css"
+      }
+    }
+  },
+  {
+    "id": "clawd-mono",
+    "name": { "zh": "爪迹等宽", "en": "Clawd Mono" },
+    "category": "handwriting",
+    "alsoIn": ["kai"],
+    "tags": [],
+    "weights": [400],
+    "variants": [],
+    "designer": "carlown",
+    "foundry": null,
+    "year": 2026,
+    "license": { "id": "Arphic-1999", "url": "https://www.freedesktop.org/wiki/Arphic_Public_License/" },
+    "source": {
+      "homepage": "https://github.com/Carlown/Clawd-Mono",
+      "download": "https://github.com/Carlown/Clawd-Mono/releases"
+    },
+    "webfont": {
+      "provider": "css",
+      "family": "Clawd Mono",
+      "css": {
+        "400": "/fonts/clawd-mono/400/result.css"
+      }
+    }
+  },
+  {
+    "id": "xixi-xiguan",
+    "name": { "zh": "吸管体", "en": "Xiguan Ti" },
+    "category": "handwriting",
+    "alsoIn": [],
+    "tags": ["cute"],
+    "weights": [400],
+    "variants": [],
+    "designer": "xixi",
+    "foundry": null,
+    "year": 2026,
+    "license": { "id": "Arphic-1999", "url": "https://www.freedesktop.org/wiki/Arphic_Public_License/" },
+    "source": {
+      "homepage": "https://www.maoken.com/freefonts/62177.html",
+      "download": "https://www.maoken.com/freefonts/62177.html"
+    },
+    "webfont": {
+      "provider": "css",
+      "family": "Xiguan Ti",
+      "css": {
+        "400": "/fonts/xixi-xiguan/400/result.css"
+      }
+    }
+  },
+  {
+    "id": "xixi-bangbang",
+    "name": { "zh": "棒棒体", "en": "Bangbang Ti" },
+    "category": "handwriting",
+    "alsoIn": [],
+    "tags": ["cute"],
+    "weights": [400],
+    "variants": [],
+    "designer": "xixi",
+    "foundry": null,
+    "year": 2026,
+    "license": { "id": "Arphic-1999", "url": "https://www.freedesktop.org/wiki/Arphic_Public_License/" },
+    "source": {
+      "homepage": "https://www.maoken.com/freefonts/62169.html",
+      "download": "https://www.maoken.com/freefonts/62169.html"
+    },
+    "webfont": {
+      "provider": "css",
+      "family": "Bangbang Ti",
+      "css": {
+        "400": "/fonts/xixi-bangbang/400/result.css"
+      }
+    }
+  },
+  {
+    "id": "xixi-xiaoya",
+    "name": { "zh": "小芽体", "en": "Xiaoya Ti" },
+    "category": "handwriting",
+    "alsoIn": [],
+    "tags": [],
+    "weights": [400],
+    "variants": [],
+    "designer": "xixi",
+    "foundry": null,
+    "year": 2026,
+    "license": { "id": "Arphic-1999", "url": "https://www.freedesktop.org/wiki/Arphic_Public_License/" },
+    "source": {
+      "homepage": "https://www.maoken.com/freefonts/62161.html",
+      "download": "https://www.maoken.com/freefonts/62161.html"
+    },
+    "webfont": {
+      "provider": "css",
+      "family": "Xiaoya Ti",
+      "css": {
+        "400": "/fonts/xixi-xiaoya/400/result.css"
+      }
+    }
+  },
+  {
+    "id": "xixi-renzhen",
+    "name": { "zh": "认真体", "en": "Renzhen Ti" },
+    "category": "handwriting",
+    "alsoIn": [],
+    "tags": [],
+    "weights": [400],
+    "variants": [],
+    "designer": "xixi",
+    "foundry": null,
+    "year": 2026,
+    "license": { "id": "Arphic-1999", "url": "https://www.freedesktop.org/wiki/Arphic_Public_License/" },
+    "source": {
+      "homepage": "https://www.maoken.com/freefonts/62154.html",
+      "download": "https://www.maoken.com/freefonts/62154.html"
+    },
+    "webfont": {
+      "provider": "css",
+      "family": "Renzhen Ti",
+      "css": {
+        "400": "/fonts/xixi-renzhen/400/result.css"
+      }
+    }
+  },
+  {
+    "id": "dinglie-xida",
+    "name": { "zh": "鼎猎西大体", "en": "Dinglie Xida" },
+    "category": "handwriting",
+    "alsoIn": [],
+    "tags": ["brush"],
+    "weights": [400],
+    "variants": [],
+    "designer": "鼎猎咨询",
+    "foundry": null,
+    "year": 2025,
+    "license": { "id": "Author-Free", "url": "https://www.maoken.com/freefonts/25353.html" },
+    "source": {
+      "homepage": "https://www.maoken.com/freefonts/25353.html",
+      "download": "https://www.maoken.com/freefonts/25353.html"
+    },
+    "webfont": {
+      "provider": "css",
+      "family": "Dinglie Xida",
+      "css": {
+        "400": "/fonts/dinglie-xida/400/result.css"
+      }
+    }
+  },
+  {
+    "id": "dinglie-kejia",
+    "name": { "zh": "鼎猎客家体", "en": "Dinglie Hakka" },
+    "category": "handwriting",
+    "alsoIn": ["display"],
+    "tags": ["brush"],
+    "weights": [400],
+    "variants": [],
+    "designer": "鼎猎咨询",
+    "foundry": null,
+    "year": 2024,
+    "license": { "id": "Author-Free", "url": "https://www.maoken.com/freefonts/22622.html" },
+    "source": {
+      "homepage": "https://www.maoken.com/freefonts/22622.html",
+      "download": "https://www.maoken.com/freefonts/22622.html"
+    },
+    "webfont": {
+      "provider": "css",
+      "family": "Dinglie Hakka",
+      "css": {
+        "400": "/fonts/dinglie-kejia/400/result.css"
+      }
+    }
+  },
+  {
+    "id": "starlove-sweety",
+    "name": { "zh": "宅在家粉條甜", "en": "StarLove Sweety" },
+    "category": "handwriting",
+    "alsoIn": [],
+    "tags": ["cute"],
+    "weights": [400],
+    "variants": [],
+    "designer": "天天宅在家",
+    "foundry": null,
+    "year": 2022,
+    "license": { "id": "Author-Free", "url": "https://www.maoken.com/freefonts/14811.html" },
+    "source": {
+      "homepage": "https://www.maoken.com/freefonts/14811.html",
+      "download": "https://www.maoken.com/freefonts/14811.html"
+    },
+    "webfont": {
+      "provider": "css",
+      "family": "StarLove Sweety",
+      "css": {
+        "400": "/fonts/starlove-sweety/400/result.css"
+      }
+    }
+  },
+  {
+    "id": "starlove-marker",
+    "name": { "zh": "宅在家麦克笔", "en": "StarLove Marker" },
+    "category": "handwriting",
+    "alsoIn": [],
+    "tags": ["cute"],
+    "weights": [400],
+    "variants": [],
+    "designer": "天天宅在家",
+    "foundry": null,
+    "year": 2020,
+    "license": { "id": "Author-Free", "url": "https://www.maoken.com/freefonts/10689.html" },
+    "source": {
+      "homepage": "https://www.maoken.com/freefonts/10689.html",
+      "download": "https://www.maoken.com/freefonts/10689.html"
+    },
+    "webfont": {
+      "provider": "css",
+      "family": "StarLove Marker",
+      "css": {
+        "400": "/fonts/starlove-marker/400/result.css"
+      }
+    }
+  },
+  {
+    "id": "starlove-pencil",
+    "name": { "zh": "宅在家自动笔", "en": "StarLove Pencil" },
+    "category": "handwriting",
+    "alsoIn": [],
+    "tags": [],
+    "weights": [400],
+    "variants": [],
+    "designer": "天天宅在家",
+    "foundry": null,
+    "year": 2019,
+    "license": { "id": "Author-Free", "url": "https://www.maoken.com/freefonts/10631.html" },
+    "source": {
+      "homepage": "https://www.maoken.com/freefonts/10631.html",
+      "download": "https://www.maoken.com/freefonts/10631.html"
+    },
+    "webfont": {
+      "provider": "css",
+      "family": "StarLove Pencil",
+      "css": {
+        "400": "/fonts/starlove-pencil/400/result.css"
+      }
+    }
+  },
+  {
+    "id": "xinyugong-zhuangjia-song",
+    "name": { "zh": "新愚公装甲宋", "en": "XinYuGong ZhuangJia Song" },
+    "category": "display",
+    "alsoIn": ["song"],
+    "tags": [],
+    "weights": [700],
+    "variants": [],
+    "designer": "新愚公",
+    "foundry": null,
+    "year": 2021,
+    "license": { "id": "OFL-1.1", "url": "https://openfontlicense.org" },
+    "source": {
+      "homepage": "https://www.maoken.com/freefonts/10863.html",
+      "download": "https://www.maoken.com/freefonts/10863.html"
+    },
+    "webfont": {
+      "provider": "css",
+      "family": "XinYuGong ZhuangJia Song",
+      "css": {
+        "700": "/fonts/xinyugong-zhuangjia-song/700/result.css"
+      }
+    }
+  },
+  {
+    "id": "xinyugong-mimang",
+    "name": { "zh": "新愚公迷茫体", "en": "XinYuGong MiMang" },
+    "category": "display",
+    "alsoIn": [],
+    "tags": ["cute"],
+    "weights": [400],
+    "variants": [],
+    "designer": "新愚公",
+    "foundry": null,
+    "year": 2020,
+    "license": { "id": "OFL-1.1", "url": "https://openfontlicense.org" },
+    "source": {
+      "homepage": "https://www.maoken.com/freefonts/7173.html",
+      "download": "https://www.maoken.com/freefonts/7173.html"
+    },
+    "webfont": {
+      "provider": "css",
+      "family": "XinYuGong MiMang",
+      "css": {
+        "400": "/fonts/xinyugong-mimang/400/result.css"
+      }
+    }
+  },
+  {
+    "id": "dinglie-ciwei",
+    "name": { "zh": "鼎猎刺猬体", "en": "Dinglie Ciwei" },
+    "category": "display",
+    "alsoIn": ["hei"],
+    "tags": [],
+    "weights": [400],
+    "variants": [],
+    "designer": "鼎猎咨询",
+    "foundry": null,
+    "year": 2025,
+    "license": { "id": "Author-Free", "url": "https://www.maoken.com/freefonts/24997.html" },
+    "source": {
+      "homepage": "https://www.maoken.com/freefonts/24997.html",
+      "download": "https://www.maoken.com/freefonts/24997.html"
+    },
+    "webfont": {
+      "provider": "css",
+      "family": "Dinglie Ciwei",
+      "css": {
+        "400": "/fonts/dinglie-ciwei/400/result.css"
+      }
+    }
+  },
+  {
+    "id": "dinglie-songke",
+    "name": { "zh": "鼎猎宋刻体", "en": "Dinglie Songke" },
+    "category": "song",
+    "alsoIn": [],
+    "tags": [],
+    "weights": [400],
+    "variants": [],
+    "designer": "鼎猎咨询",
+    "foundry": null,
+    "year": 2024,
+    "license": { "id": "Author-Free", "url": "https://www.maoken.com/freefonts/24569.html" },
+    "source": {
+      "homepage": "https://www.maoken.com/freefonts/24569.html",
+      "download": "https://www.maoken.com/freefonts/24569.html"
+    },
+    "webfont": {
+      "provider": "css",
+      "family": "Dinglie Songke",
+      "css": {
+        "400": "/fonts/dinglie-songke/400/result.css"
+      }
+    }
+  },
+  {
+    "id": "gensen-rounded",
+    "name": { "zh": "源泉圆体", "en": "GenSenRounded" },
+    "category": "rounded",
+    "alsoIn": [],
+    "tags": [],
+    "weights": [400],
+    "variants": [],
+    "designer": "But Ko（ButTaiwan）",
+    "foundry": null,
+    "year": 2015,
+    "license": { "id": "OFL-1.1", "url": "https://github.com/ButTaiwan/gensen-font/blob/master/SIL_Open_Font_License_1.1.txt" },
+    "source": {
+      "homepage": "https://github.com/ButTaiwan/gensen-font",
+      "download": "https://github.com/ButTaiwan/gensen-font/releases"
+    },
+    "webfont": {
+      "provider": "css",
+      "family": "GenSenRounded",
+      "css": {
+        "400": "/fonts/gensen-rounded/400/result.css"
+      }
+    }
+  },
+  {
+    "id": "genseki-gothic",
+    "name": { "zh": "源石黑体", "en": "GenSekiGothic" },
+    "category": "hei",
+    "alsoIn": [],
+    "tags": [],
+    "weights": [400],
+    "variants": [],
+    "designer": "But Ko（ButTaiwan）",
+    "foundry": null,
+    "year": 2016,
+    "license": { "id": "OFL-1.1", "url": "https://github.com/ButTaiwan/genseki-font/blob/master/SIL_Open_Font_License_1.1.txt" },
+    "source": {
+      "homepage": "https://github.com/ButTaiwan/genseki-font",
+      "download": "https://github.com/ButTaiwan/genseki-font/releases"
+    },
+    "webfont": {
+      "provider": "css",
+      "family": "GenSekiGothic",
+      "css": {
+        "400": "/fonts/genseki-gothic/400/result.css"
+      }
+    }
+  },
+  {
+    "id": "genryu-min",
+    "name": { "zh": "源流明体", "en": "GenRyuMin" },
+    "category": "song",
+    "alsoIn": [],
+    "tags": [],
+    "weights": [400],
+    "variants": [],
+    "designer": "But Ko（ButTaiwan）",
+    "foundry": null,
+    "year": 2017,
+    "license": { "id": "OFL-1.1", "url": "https://github.com/ButTaiwan/genryu-font/blob/master/SIL_Open_Font_License_1.1.txt" },
+    "source": {
+      "homepage": "https://github.com/ButTaiwan/genryu-font",
+      "download": "https://github.com/ButTaiwan/genryu-font/releases"
+    },
+    "webfont": {
+      "provider": "css",
+      "family": "GenRyuMin",
+      "css": {
+        "400": "/fonts/genryu-min/400/result.css"
+      }
+    }
+  },
+  {
+    "id": "genwan-min",
+    "name": { "zh": "源云明体", "en": "GenWanMin" },
+    "category": "song",
+    "alsoIn": [],
+    "tags": [],
+    "weights": [400],
+    "variants": [],
+    "designer": "But Ko（ButTaiwan）",
+    "foundry": null,
+    "year": 2017,
+    "license": { "id": "OFL-1.1", "url": "https://github.com/ButTaiwan/genwan-font/blob/master/SIL_Open_Font_License_1.1.txt" },
+    "source": {
+      "homepage": "https://github.com/ButTaiwan/genwan-font",
+      "download": "https://github.com/ButTaiwan/genwan-font/releases"
+    },
+    "webfont": {
+      "provider": "css",
+      "family": "GenWanMin",
+      "css": {
+        "400": "/fonts/genwan-min/400/result.css"
+      }
+    }
+  },
+  {
+    "id": "genki-min",
+    "name": { "zh": "源起明体", "en": "GenKiMin" },
+    "category": "song",
+    "alsoIn": [],
+    "tags": [],
+    "weights": [400],
+    "variants": [],
+    "designer": "But Ko（ButTaiwan）",
+    "foundry": null,
+    "year": 2024,
+    "license": { "id": "OFL-1.1", "url": "https://github.com/ButTaiwan/genyo-font/blob/master/SIL_Open_Font_License_1.1.txt" },
+    "source": {
+      "homepage": "https://github.com/ButTaiwan/genyo-font",
+      "download": "https://github.com/ButTaiwan/genyo-font/releases"
+    },
+    "webfont": {
+      "provider": "css",
+      "family": "GenKiMin",
+      "css": {
+        "400": "/fonts/genki-min/400/result.css"
+      }
+    }
+  },
+  {
+    "id": "taipei-sans",
+    "name": { "zh": "台北黑体", "en": "Taipei Sans TC Beta" },
+    "category": "hei",
+    "alsoIn": [],
+    "tags": [],
+    "weights": [400],
+    "variants": [],
+    "designer": "翰字铸造（JT Foundry）",
+    "foundry": null,
+    "year": 2019,
+    "license": { "id": "OFL-1.1", "url": "https://openfontlicense.org" },
+    "source": {
+      "homepage": "https://sites.google.com/view/jtfoundry/zh-tw/downloads",
+      "download": "https://www.maoken.com/freefonts/721.html"
+    },
+    "webfont": {
+      "provider": "css",
+      "family": "Taipei Sans TC Beta",
+      "css": {
+        "400": "/fonts/taipei-sans/400/result.css"
+      }
+    }
+  },
+  {
+    "id": "skel-sans",
+    "name": { "zh": "骨黑体", "en": "Skel Sans" },
+    "category": "hei",
+    "alsoIn": [],
+    "tags": [],
+    "weights": [400],
+    "variants": [],
+    "designer": "pacpapapa",
+    "foundry": null,
+    "year": 2026,
+    "license": { "id": "OFL-1.1", "url": "https://github.com/pacpapapa/skel-sans/releases/download/v1.001/LICENSE.txt" },
+    "source": {
+      "homepage": "https://github.com/pacpapapa/skel-sans",
+      "download": "https://github.com/pacpapapa/skel-sans/releases"
+    },
+    "webfont": {
+      "provider": "css",
+      "family": "ZX skel-sans",
+      "css": {
+        "400": "/fonts/skel-sans/400/result.css"
+      }
+    }
+  },
+  {
+    "id": "jyunsaikaai",
+    "name": { "zh": "芫茜雅楷", "en": "Jyunsaikaai" },
+    "category": "kai",
+    "alsoIn": ["handwriting"],
+    "tags": [],
+    "weights": [400],
+    "variants": [],
+    "designer": "ItMarki",
+    "foundry": null,
+    "year": 2022,
+    "license": { "id": "OFL-1.1", "url": "https://github.com/ItMarki/jyunsaikaai" },
+    "source": {
+      "homepage": "https://github.com/ItMarki/jyunsaikaai",
+      "download": "https://github.com/ItMarki/jyunsaikaai/releases"
+    },
+    "webfont": {
+      "provider": "css",
+      "family": "Jyunsaikaai",
+      "css": {
+        "400": "/fonts/jyunsaikaai/400/result.css"
+      }
+    }
+  },
+  {
+    "id": "chiron-hei-hk",
+    "name": { "zh": "昭源黑体", "en": "Chiron Hei HK" },
+    "category": "hei",
+    "alsoIn": [],
+    "tags": [],
+    "weights": [400],
+    "variants": [],
+    "designer": "Tamcy",
+    "foundry": null,
+    "year": 2022,
+    "license": { "id": "OFL-1.1", "url": "https://github.com/chiron-fonts/chiron-hei-hk/blob/release/LICENSE.md" },
+    "source": {
+      "homepage": "https://github.com/chiron-fonts/chiron-hei-hk",
+      "download": "https://github.com/chiron-fonts/chiron-hei-hk"
+    },
+    "webfont": {
+      "provider": "css",
+      "family": "Chiron Hei HK",
+      "css": {
+        "400": "/fonts/chiron-hei-hk/400/result.css"
+      }
+    }
+  },
+  {
+    "id": "chiron-sung-hk",
+    "name": { "zh": "昭源宋体", "en": "Chiron Sung HK" },
+    "category": "song",
+    "alsoIn": [],
+    "tags": [],
+    "weights": [400],
+    "variants": [],
+    "designer": "Tamcy",
+    "foundry": null,
+    "year": 2021,
+    "license": { "id": "OFL-1.1", "url": "https://github.com/chiron-fonts/chiron-sung-hk/blob/release/LICENSE.md" },
+    "source": {
+      "homepage": "https://github.com/chiron-fonts/chiron-sung-hk",
+      "download": "https://github.com/chiron-fonts/chiron-sung-hk"
+    },
+    "webfont": {
+      "provider": "css",
+      "family": "Chiron Sung HK",
+      "css": {
+        "400": "/fonts/chiron-sung-hk/400/result.css"
+      }
+    }
+  },
+  {
+    "id": "chiron-goround-tc",
+    "name": { "zh": "昭源环方", "en": "Chiron GoRound TC" },
+    "category": "rounded",
+    "alsoIn": [],
+    "tags": [],
+    "weights": [400],
+    "variants": [],
+    "designer": "Tamcy",
+    "foundry": null,
+    "year": 2024,
+    "license": { "id": "OFL-1.1", "url": "https://github.com/chiron-fonts/chiron-go-round-tc/blob/release/LICENSE.md" },
+    "source": {
+      "homepage": "https://github.com/chiron-fonts/chiron-go-round-tc",
+      "download": "https://github.com/chiron-fonts/chiron-go-round-tc"
+    },
+    "webfont": {
+      "provider": "css",
+      "family": "Chiron GoRound TC",
+      "css": {
+        "400": "/fonts/chiron-goround-tc/400/result.css"
+      }
+    }
+  },
+  {
+    "id": "zev-hei-tc",
+    "name": { "zh": "宙黑体", "en": "Zev Hei TC" },
+    "category": "hei",
+    "alsoIn": [],
+    "tags": [],
+    "weights": [400],
+    "variants": [],
+    "designer": "Tamcy",
+    "foundry": null,
+    "year": 2026,
+    "license": { "id": "OFL-1.1", "url": "https://github.com/chiron-fonts/zev-hei-tc/blob/master/LICENSE.md" },
+    "source": {
+      "homepage": "https://github.com/chiron-fonts/zev-hei-tc",
+      "download": "https://github.com/chiron-fonts/zev-hei-tc"
+    },
+    "webfont": {
+      "provider": "css",
+      "family": "Zev Hei TC",
+      "css": {
+        "400": "/fonts/zev-hei-tc/400/result.css"
+      }
+    }
+  },
+  {
+    "id": "chiukong-gothic",
+    "name": { "zh": "秋空黑体", "en": "ChiuKong Gothic" },
+    "category": "hei",
+    "alsoIn": [],
+    "tags": [],
+    "weights": [400],
+    "variants": [],
+    "designer": "秋明（ChiuMing-Neko）",
+    "foundry": null,
+    "year": 2021,
+    "license": { "id": "OFL-1.1", "url": "https://github.com/ChiuMing-Neko/ChiuKongGothic/blob/main/LICENSE.txt" },
+    "source": {
+      "homepage": "https://github.com/ChiuMing-Neko/ChiuKongGothic",
+      "download": "https://github.com/ChiuMing-Neko/ChiuKongGothic/releases"
+    },
+    "webfont": {
+      "provider": "css",
+      "family": "ChiuKong Gothic",
+      "css": {
+        "400": "/fonts/chiukong-gothic/400/result.css"
+      }
+    }
+  },
+  {
+    "id": "hanamin",
+    "name": { "zh": "花园明朝体", "en": "HanaMin" },
+    "category": "song",
+    "alsoIn": [],
+    "tags": [],
+    "weights": [400],
+    "variants": [],
+    "designer": "GlyphWiki 项目（上地宏一）",
+    "foundry": null,
+    "year": 2009,
+    "license": { "id": "GlyphWiki", "url": "https://glyphwiki.org/wiki/GlyphWiki:%E3%83%87%E3%83%BC%E3%82%BF%E3%83%BB%E8%A8%98%E4%BA%8B%E3%81%AE%E3%83%A9%E3%82%A4%E3%82%BB%E3%83%B3%E3%82%B9" },
+    "source": {
+      "homepage": "https://glyphwiki.org/wiki/GlyphWiki:%E8%8A%B1%E5%9C%92%E3%83%95%E3%82%A9%E3%83%B3%E3%83%88",
+      "download": "https://www.maoken.com/freefonts/112.html"
+    },
+    "webfont": {
+      "provider": "css",
+      "family": "HanaMin",
+      "css": {
+        "400": "/fonts/hanamin/400/result.css"
+      }
+    }
+  },
+  {
+    "id": "cjkfonts-allseto",
+    "name": { "zh": "cjkFonts全濑体", "en": "cjkFonts AllSeto" },
+    "category": "handwriting",
+    "alsoIn": [],
+    "tags": [],
+    "weights": [400],
+    "variants": [],
+    "designer": "cjkFonts",
+    "foundry": null,
+    "year": 2020,
+    "license": { "id": "OFL-1.1", "url": "https://openfontlicense.org" },
+    "source": {
+      "homepage": "https://www.cjkfonts.io/blog/cjkfonts_allseto",
+      "download": "https://www.maoken.com/freefonts/5012.html"
+    },
+    "webfont": {
+      "provider": "css",
+      "family": "cjkFonts AllSeto",
+      "css": {
+        "400": "/fonts/cjkfonts-allseto/400/result.css"
+      }
+    }
+  },
+  {
+    "id": "myuppy-gb",
+    "name": { "zh": "MYuppy GB", "en": "MYuppy GB" },
+    "category": "display",
+    "alsoIn": ["hei"],
+    "tags": [],
+    "weights": [400],
+    "variants": [],
+    "designer": "Monotype",
+    "foundry": "Monotype",
+    "year": 2000,
+    "license": { "id": "EPL-1.0", "url": "https://www.eclipse.org/legal/epl-v10.html" },
+    "source": {
+      "homepage": "https://github.com/OpenMandrivaAssociation/fonts-ttf-myuppy",
+      "download": "https://github.com/OpenMandrivaAssociation/fonts-ttf-myuppy"
+    },
+    "webfont": {
+      "provider": "css",
+      "family": "ZX myuppy-gb",
+      "css": {
+        "400": "/fonts/myuppy-gb/400/result.css"
+      }
+    }
+  },
+  {
+    "id": "wd-xl-lubrifont",
+    "name": { "zh": "WD-XL滑油字", "en": "WD-XL Lubrifont SC" },
+    "category": "display",
+    "alsoIn": [],
+    "tags": [],
+    "weights": [400],
+    "variants": [],
+    "designer": "NightFurySL2001",
+    "foundry": null,
+    "year": 2021,
+    "license": { "id": "OFL-1.1", "url": "https://github.com/NightFurySL2001/WD-XL-font/blob/master/OFL.txt" },
+    "source": {
+      "homepage": "https://github.com/NightFurySL2001/WD-XL-font",
+      "download": "https://github.com/NightFurySL2001/WD-XL-font/releases"
+    },
+    "webfont": {
+      "provider": "css",
+      "family": "WD-XL Lubrifont SC",
+      "css": {
+        "400": "/fonts/wd-xl-lubrifont/400/result.css"
+      }
+    }
+  },
+  {
+    "id": "ibm-plex-sans-sc",
+    "name": { "zh": "IBM Plex Sans SC", "en": "IBM Plex Sans SC" },
+    "category": "hei",
+    "alsoIn": [],
+    "tags": [],
+    "weights": [400],
+    "variants": [],
+    "designer": "Mike Abbink, Bold Monday",
+    "foundry": "IBM",
+    "year": 2024,
+    "license": { "id": "OFL-1.1", "url": "https://github.com/IBM/plex/blob/master/LICENSE.txt" },
+    "source": {
+      "homepage": "https://github.com/IBM/plex",
+      "download": "https://github.com/IBM/plex/releases/tag/%40ibm%2Fplex-sans-sc%401.1.0"
+    },
+    "webfont": {
+      "provider": "css",
+      "family": "ZX ibm-plex-sans-sc",
+      "css": {
+        "400": "/fonts/ibm-plex-sans-sc/400/result.css"
+      }
+    }
+  },
+  {
+    "id": "droid-sans-fallback",
+    "name": { "zh": "Droid Sans Fallback", "en": "Droid Sans Fallback" },
+    "category": "hei",
+    "alsoIn": [],
+    "tags": [],
+    "weights": [400],
+    "variants": [],
+    "designer": "Ascender Corporation",
+    "foundry": "Google",
+    "year": 2008,
+    "license": { "id": "Apache-2.0", "url": "https://www.apache.org/licenses/LICENSE-2.0" },
+    "source": {
+      "homepage": "https://github.com/aosp-mirror/platform_frameworks_base/tree/master/data/fonts",
+      "download": "https://www.maoken.com/freefonts/2428.html"
+    },
+    "webfont": {
+      "provider": "css",
+      "family": "Droid Sans Fallback",
+      "css": {
+        "400": "/fonts/droid-sans-fallback/400/result.css"
+      }
+    }
+  },
+  {
+    "id": "babelstone-han",
+    "name": { "zh": "巴贝斯通汉", "en": "BabelStone Han" },
+    "category": "song",
+    "alsoIn": [],
+    "tags": [],
+    "weights": [400],
+    "variants": [],
+    "designer": "Andrew West",
+    "foundry": null,
+    "year": 2009,
+    "license": { "id": "Arphic-1999", "url": "http://ftp.gnu.org/non-gnu/chinese-fonts-truetype/LICENSE" },
+    "source": {
+      "homepage": "https://www.babelstone.co.uk/Fonts/Han.html",
+      "download": "https://www.babelstone.co.uk/Fonts/Han.html"
+    },
+    "webfont": {
+      "provider": "css",
+      "family": "ZX babelstone-han",
+      "css": {
+        "400": "/fonts/babelstone-han/400/result.css"
+      }
+    }
+  },
+  {
+    "id": "nnv-lenh-nom",
+    "name": { "zh": "NNV令书", "en": "NNV Lenh Nom" },
+    "category": "handwriting",
+    "alsoIn": [],
+    "tags": ["brush"],
+    "weights": [400],
+    "variants": [],
+    "designer": "Nôm Na Việt（nomnaviet）",
+    "foundry": null,
+    "year": 2026,
+    "license": { "id": "OFL-1.1", "url": "https://github.com/nomnaviet/nnv-fonts" },
+    "source": {
+      "homepage": "https://github.com/nomnaviet/nnv-fonts",
+      "download": "https://github.com/nomnaviet/nnv-fonts/releases"
+    },
+    "webfont": {
+      "provider": "css",
+      "family": "NNV Lenh Nom",
+      "css": {
+        "400": "/fonts/nnv-lenh-nom/400/result.css"
+      }
+    }
+  },
+  {
+    "id": "terrarum-sans-bitmap",
+    "name": { "zh": "Terrarum Sans Bitmap", "en": "Terrarum Sans Bitmap" },
+    "category": "display",
+    "alsoIn": ["hei"],
+    "tags": ["pixel"],
+    "weights": [400],
+    "variants": [],
+    "designer": "CuriousTorvald",
+    "foundry": null,
+    "year": 2017,
+    "license": { "id": "OFL-1.1", "url": "https://github.com/curioustorvald/Terrarum-sans-bitmap/blob/master/LICENSE.md" },
+    "source": {
+      "homepage": "https://github.com/curioustorvald/Terrarum-sans-bitmap",
+      "download": "https://github.com/curioustorvald/Terrarum-sans-bitmap/releases"
+    },
+    "webfont": {
+      "provider": "css",
+      "family": "ZX terrarum-sans-bitmap",
+      "css": {
+        "400": "/fonts/terrarum-sans-bitmap/400/result.css"
+      }
+    }
+  },
+  {
+    "id": "cascadia-next-sc",
+    "name": { "zh": "Cascadia Next SC", "en": "Cascadia Next SC" },
+    "category": "hei",
+    "alsoIn": [],
+    "tags": [],
+    "weights": [400],
+    "variants": [],
+    "designer": "Aaron Bell",
+    "foundry": "Microsoft",
+    "year": 2024,
+    "license": { "id": "OFL-1.1", "url": "https://github.com/microsoft/cascadia-code/blob/main/LICENSE" },
+    "source": {
+      "homepage": "https://github.com/microsoft/cascadia-code",
+      "download": "https://github.com/microsoft/cascadia-code/releases/tag/cascadia-next"
+    },
+    "webfont": {
+      "provider": "css",
+      "family": "Cascadia Next SC",
+      "css": {
+        "400": "/fonts/cascadia-next-sc/400/result.css"
+      }
+    }
+  },
+  {
+    "id": "huayuan-gothic",
+    "name": { "zh": "桦源黑体", "en": "Huayuan Gothic" },
+    "category": "hei",
+    "alsoIn": [],
+    "tags": [],
+    "weights": [400],
+    "variants": [],
+    "designer": "lapomme",
+    "foundry": null,
+    "year": 2020,
+    "license": { "id": "OFL-1.1", "url": "https://github.com/lapomme/huayuan/blob/main/LICENCE.txt" },
+    "source": {
+      "homepage": "https://github.com/lapomme/huayuan",
+      "download": "https://github.com/lapomme/huayuan/releases"
+    },
+    "webfont": {
+      "provider": "css",
+      "family": "ZX huayuan-gothic",
+      "css": {
+        "400": "/fonts/huayuan-gothic/400/result.css"
+      }
+    }
+  },
+  {
+    "id": "swei-dart-leg",
+    "name": { "zh": "狮尾飞腿黑体", "en": "Swei Dart Leg Sans" },
+    "category": "hei",
+    "alsoIn": [],
+    "tags": [],
+    "weights": [400],
+    "variants": [],
+    "designer": "max32002（姚俊宇）",
+    "foundry": null,
+    "year": 2020,
+    "license": { "id": "OFL-1.1", "url": "https://github.com/max32002/swei-dart-leg/blob/master/SIL_Open_Font_License_1.1.txt" },
+    "source": {
+      "homepage": "https://github.com/max32002/swei-dart-leg",
+      "download": "https://github.com/max32002/swei-dart-leg"
+    },
+    "webfont": {
+      "provider": "css",
+      "family": "Swei Dart Leg Sans",
+      "css": {
+        "400": "/fonts/swei-dart-leg/400/result.css"
+      }
+    }
+  },
+  {
+    "id": "liansheng-lingguangti",
+    "name": { "zh": "莲生灵光体", "en": "Liansheng Lingguangti" },
+    "category": "handwriting",
+    "alsoIn": [],
+    "tags": [],
+    "weights": [400],
+    "variants": [],
+    "designer": "kimwing",
+    "foundry": null,
+    "year": 2026,
+    "license": { "id": "Arphic-1999", "url": "https://github.com/kim-wing/liansheng-lingguangti/blob/main/LICENSE" },
+    "source": {
+      "homepage": "https://github.com/kim-wing/liansheng-lingguangti",
+      "download": "https://github.com/kim-wing/liansheng-lingguangti/releases"
+    },
+    "webfont": {
+      "provider": "css",
+      "family": "Liansheng Lingguangti",
+      "css": {
+        "400": "/fonts/liansheng-lingguangti/400/result.css"
+      }
+    }
+  },
+  {
+    "id": "acy",
+    "name": { "zh": "Acy手写体", "en": "Acy" },
+    "category": "handwriting",
+    "alsoIn": [],
+    "tags": [],
+    "weights": [400],
+    "variants": [],
+    "designer": "lxfly2000",
+    "foundry": null,
+    "year": 2018,
+    "license": { "id": "OFL-1.1", "url": "https://github.com/lxfly2000/Acy-Font/blob/master/LICENSE.TXT" },
+    "source": {
+      "homepage": "https://github.com/lxfly2000/Acy-Font",
+      "download": "https://github.com/lxfly2000/Acy-Font/releases"
+    },
+    "webfont": {
+      "provider": "css",
+      "family": "ZX acy",
+      "css": {
+        "400": "/fonts/acy/400/result.css"
+      }
+    }
+  },
+  {
+    "id": "chill-longcang-kai",
+    "name": { "zh": "寒蝉龙藏楷书", "en": "Chill LongCang Kai" },
+    "category": "handwriting",
+    "alsoIn": ["kai"],
+    "tags": ["brush"],
+    "weights": [400],
+    "variants": [],
+    "designer": "寒蝉字型（ChillType）",
+    "foundry": "寒蝉字型",
+    "year": 2023,
+    "license": { "id": "OFL-1.1", "url": "https://github.com/Warren2060/ChillCalligraphy" },
+    "source": {
+      "homepage": "https://github.com/Warren2060/ChillCalligraphy",
+      "download": "https://github.com/Warren2060/ChillCalligraphy/releases"
+    },
+    "webfont": {
+      "provider": "css",
+      "family": "Chill LongCang Kai",
+      "css": {
+        "400": "/fonts/chill-longcang-kai/400/result.css"
+      }
+    }
+  },
+  {
+    "id": "chill-huo-fangkai",
+    "name": { "zh": "寒蝉活仿楷", "en": "Chill HuoFangKai" },
+    "category": "kai",
+    "alsoIn": [],
+    "tags": [],
+    "weights": [400],
+    "variants": [],
+    "designer": "寒蝉字型（ChillType）",
+    "foundry": "寒蝉字型",
+    "year": 2024,
+    "license": { "id": "OFL-1.1", "url": "https://github.com/Warren2060/ChillMovableType/blob/main/LICENSE" },
+    "source": {
+      "homepage": "https://github.com/Warren2060/ChillMovableType",
+      "download": "https://github.com/Warren2060/ChillMovableType/releases"
+    },
+    "webfont": {
+      "provider": "css",
+      "family": "ZX chill-huo-fangkai",
+      "css": {
+        "400": "/fonts/chill-huo-fangkai/400/result.css"
+      }
+    }
+  },
+  {
+    "id": "chisuga-shotai",
+    "name": { "zh": "千菅書体", "en": "Chisuga Shotai" },
+    "category": "kai",
+    "alsoIn": [],
+    "tags": [],
+    "weights": [400],
+    "variants": [],
+    "designer": "ChisugaMaeka",
+    "foundry": null,
+    "year": 2025,
+    "license": { "id": "OFL-1.1", "url": "https://github.com/ChisugaMaeka/Chisuga-Shotai/blob/main/OFL.txt" },
+    "source": {
+      "homepage": "https://github.com/ChisugaMaeka/Chisuga-Shotai",
+      "download": "https://github.com/ChisugaMaeka/Chisuga-Shotai/releases"
+    },
+    "webfont": {
+      "provider": "css",
+      "family": "Chisuga Shotai",
+      "css": {
+        "400": "/fonts/chisuga-shotai/400/result.css"
+      }
+    }
+  },
+  {
+    "id": "sotyr-fangsong",
+    "name": { "zh": "仲春仿宋", "en": "Sotyr Fangsong" },
+    "category": "song",
+    "alsoIn": [],
+    "tags": ["fangsong"],
+    "weights": [400],
+    "variants": [],
+    "designer": "Hulenkius",
+    "foundry": null,
+    "year": 2025,
+    "license": { "id": "OFL-1.1", "url": "https://github.com/Hulenkius/sotyr/blob/main/OFL.txt" },
+    "source": {
+      "homepage": "https://github.com/Hulenkius/sotyr",
+      "download": "https://github.com/Hulenkius/sotyr"
+    },
+    "webfont": {
+      "provider": "css",
+      "family": "Sotyr Fangsong",
+      "css": {
+        "400": "/fonts/sotyr-fangsong/400/result.css"
+      }
+    }
+  },
+  {
+    "id": "src-ming",
+    "name": { "zh": "源意明体", "en": "SrcMing" },
+    "category": "song",
+    "alsoIn": [],
+    "tags": [],
+    "weights": [400],
+    "variants": [],
+    "designer": "綿雲飴里（MY1L）",
+    "foundry": null,
+    "year": 2021,
+    "license": { "id": "OFL-1.1", "url": "https://github.com/MY1L/HanItalic" },
+    "source": {
+      "homepage": "https://github.com/MY1L/HanItalic",
+      "download": "https://github.com/MY1L/HanItalic/releases"
+    },
+    "webfont": {
+      "provider": "css",
+      "family": "SrcMing",
+      "css": {
+        "400": "/fonts/src-ming/400/result.css"
+      }
+    }
+  },
+  {
+    "id": "nano-quan-dasong",
+    "name": { "zh": "纳米全大宋", "en": "NanoQyongDaSong" },
+    "category": "song",
+    "alsoIn": [],
+    "tags": [],
+    "weights": [400],
+    "variants": [],
+    "designer": "寒沙",
+    "foundry": null,
+    "year": 2025,
+    "license": { "id": "OFL-1.1", "url": "https://github.com/Hansha2011/NanoQyoanDaSong" },
+    "source": {
+      "homepage": "https://github.com/Hansha2011/NanoQyoanDaSong",
+      "download": "https://github.com/Hansha2011/NanoQyoanDaSong/releases"
+    },
+    "webfont": {
+      "provider": "css",
+      "family": "NanoQyongDaSong",
+      "css": {
+        "400": "/fonts/nano-quan-dasong/400/result.css"
+      }
+    }
+  },
+  {
+    "id": "nano-old-song",
+    "name": { "zh": "纳米老宋", "en": "NanoOldSong" },
+    "category": "song",
+    "alsoIn": [],
+    "tags": [],
+    "weights": [400],
+    "variants": [],
+    "designer": "寒沙",
+    "foundry": null,
+    "year": 2024,
+    "license": { "id": "Author-Free", "url": "https://github.com/Hansha2011/NanoOldSong#字体授权" },
+    "source": {
+      "homepage": "https://github.com/Hansha2011/NanoOldSong",
+      "download": "https://github.com/Hansha2011/NanoOldSong/releases"
+    },
+    "webfont": {
+      "provider": "css",
+      "family": "ZX nano-old-song",
+      "css": {
+        "400": "/fonts/nano-old-song/400/result.css"
+      }
+    }
+  },
+  {
+    "id": "usmcc-yuanjian-tecu",
+    "name": { "zh": "USMCC源简特粗体", "en": "USMCC Yuanjiantecu" },
+    "category": "song",
+    "alsoIn": ["display"],
+    "tags": [],
+    "weights": [400],
+    "variants": [],
+    "designer": "USMCC组织",
+    "foundry": null,
+    "year": 2025,
+    "license": { "id": "OFL-1.1", "url": "https://github.com/buwuzhengyedexiaoji/USMCCyuanjiantecu/blob/main/OFL.txt" },
+    "source": {
+      "homepage": "https://github.com/buwuzhengyedexiaoji/USMCCyuanjiantecu",
+      "download": "https://github.com/buwuzhengyedexiaoji/USMCCyuanjiantecu/releases"
+    },
+    "webfont": {
+      "provider": "css",
+      "family": "USMCC Yuanjiantecu",
+      "css": {
+        "400": "/fonts/usmcc-yuanjian-tecu/400/result.css"
+      }
+    }
+  },
+  {
+    "id": "daigo-minteu",
+    "name": { "zh": "醍醐书体", "en": "Daigo Minteu A" },
+    "category": "song",
+    "alsoIn": [],
+    "tags": [],
+    "weights": [400],
+    "variants": [],
+    "designer": "字体维基网友（GlyphWiki）",
+    "foundry": null,
+    "year": 2014,
+    "license": { "id": "GlyphWiki", "url": "http://zhs.glyphwiki.org/wiki/GlyphWiki:%e8%91%97%e4%bd%9c%e6%9d%83%e4%b8%8e%e8%ae%b8%e5%8f%af%e5%8d%8f%e8%ae%ae" },
+    "source": {
+      "homepage": "https://www.maoken.com/freefonts/4518.html",
+      "download": "https://www.maoken.com/freefonts/4518.html"
+    },
+    "webfont": {
+      "provider": "css",
+      "family": "Daigo Minteu A",
+      "css": {
+        "400": "/fonts/daigo-minteu/400/result.css"
+      }
+    }
+  },
+  {
+    "id": "trw-ud-mincho",
+    "name": { "zh": "TRW UD明朝", "en": "TRW UD Mincho" },
+    "category": "song",
+    "alsoIn": [],
+    "tags": [],
+    "weights": [400],
+    "variants": [],
+    "designer": "特里王",
+    "foundry": null,
+    "year": 2024,
+    "license": { "id": "OFL-1.1", "url": "https://openfontlicense.org" },
+    "source": {
+      "homepage": "https://www.maoken.com/freefonts/24466.html",
+      "download": "https://www.maoken.com/freefonts/24466.html"
+    },
+    "webfont": {
+      "provider": "css",
+      "family": "TRW UD Mincho",
+      "css": {
+        "400": "/fonts/trw-ud-mincho/400/result.css"
+      }
+    }
+  },
+  {
+    "id": "mizuki-ming",
+    "name": { "zh": "水木明体", "en": "Mizuki Ming" },
+    "category": "song",
+    "alsoIn": [],
+    "tags": [],
+    "weights": [400],
+    "variants": [],
+    "designer": "岛田水木",
+    "foundry": null,
+    "year": 2024,
+    "license": { "id": "IPA", "url": "https://github.com/MEE-Developers/Mizuki-Ming/blob/main/LICENSE.md" },
+    "source": {
+      "homepage": "https://github.com/MEE-Developers/Mizuki-Ming",
+      "download": "https://github.com/MEE-Developers/Mizuki-Ming/releases"
+    },
+    "webfont": {
+      "provider": "css",
+      "family": "ZX mizuki-ming",
+      "css": {
+        "400": "/fonts/mizuki-ming/400/result.css"
+      }
+    }
+  },
+  {
+    "id": "lorchin-sans",
+    "name": { "zh": "落尘无衬", "en": "Lorchin Sans P0" },
+    "category": "hei",
+    "alsoIn": [],
+    "tags": [],
+    "weights": [400],
+    "variants": [],
+    "designer": "Losketch",
+    "foundry": null,
+    "year": 2024,
+    "license": { "id": "WTFPL", "url": "https://github.com/Losketch/LorchinSans/blob/main/LICENSE" },
+    "source": {
+      "homepage": "https://github.com/Losketch/LorchinSans",
+      "download": "https://github.com/Losketch/LorchinSans/releases"
+    },
+    "webfont": {
+      "provider": "css",
+      "family": "Lorchin Sans P0",
+      "css": {
+        "400": "/fonts/lorchin-sans/400/result.css"
+      }
+    }
+  },
+  {
+    "id": "monu-titl",
+    "name": { "zh": "典迹题幕", "en": "Monu Titl" },
+    "category": "hei",
+    "alsoIn": ["display"],
+    "tags": [],
+    "weights": [400],
+    "variants": [],
+    "designer": "綿雲飴里（MY1L）",
+    "foundry": null,
+    "year": 2024,
+    "license": { "id": "OFL-1.1", "url": "https://github.com/MY1L/Monu" },
+    "source": {
+      "homepage": "https://github.com/MY1L/Monu",
+      "download": "https://github.com/MY1L/Monu/releases/tag/Titl"
+    },
+    "webfont": {
+      "provider": "css",
+      "family": "Monu Titl",
+      "css": {
+        "400": "/fonts/monu-titl/400/result.css"
+      }
+    }
+  },
+  {
+    "id": "sthginkra",
+    "name": { "zh": "舟方日明体", "en": "Sthginkra" },
+    "category": "hei",
+    "alsoIn": [],
+    "tags": [],
+    "weights": [400],
+    "variants": [],
+    "designer": "綿雲飴里（MY1L）",
+    "foundry": null,
+    "year": 2020,
+    "license": { "id": "OFL-1.1", "url": "https://github.com/MY1L/HanItalic" },
+    "source": {
+      "homepage": "https://github.com/MY1L/HanItalic",
+      "download": "https://github.com/MY1L/HanItalic/releases"
+    },
+    "webfont": {
+      "provider": "css",
+      "family": "Sthginkra",
+      "css": {
+        "400": "/fonts/sthginkra/400/result.css"
+      }
+    }
+  },
+  {
+    "id": "howsenliu-fangrun",
+    "name": { "zh": "柳皓升方润黑体", "en": "HowsenLiu Fangrun" },
+    "category": "hei",
+    "alsoIn": [],
+    "tags": [],
+    "weights": [400],
+    "variants": [],
+    "designer": "柳皓升",
+    "foundry": null,
+    "year": 2026,
+    "license": { "id": "OFL-1.1", "url": "https://github.com/HowsenLiu/HowsenLiuFangrun/releases/download/v2.000/LICENSE-OFL-1.1.txt" },
+    "source": {
+      "homepage": "https://github.com/HowsenLiu/HowsenLiuFangrun",
+      "download": "https://github.com/HowsenLiu/HowsenLiuFangrun/releases"
+    },
+    "webfont": {
+      "provider": "css",
+      "family": "ZX howsenliu-fangrun",
+      "css": {
+        "400": "/fonts/howsenliu-fangrun/400/result.css"
+      }
+    }
+  },
+  {
+    "id": "howl-eqhi-sans",
+    "name": { "zh": "嗷呜等高体", "en": "Howling EqHi Sans" },
+    "category": "hei",
+    "alsoIn": [],
+    "tags": [],
+    "weights": [400],
+    "variants": [],
+    "designer": "嗷呜风字（howlingFounts）",
+    "foundry": null,
+    "year": 2026,
+    "license": { "id": "OFL-1.1", "url": "https://github.com/howlingFounts/EqHiSans" },
+    "source": {
+      "homepage": "https://github.com/howlingFounts/EqHiSans",
+      "download": "https://github.com/howlingFounts/EqHiSans/releases"
+    },
+    "webfont": {
+      "provider": "css",
+      "family": "Howling EqHi Sans",
+      "css": {
+        "400": "/fonts/howl-eqhi-sans/400/result.css"
+      }
+    }
+  },
+  {
+    "id": "chill-huo-gothic",
+    "name": { "zh": "寒蝉活黑体", "en": "Chill HuoGothic" },
+    "category": "hei",
+    "alsoIn": [],
+    "tags": [],
+    "weights": [700],
+    "variants": [],
+    "designer": "寒蝉字型（ChillType）",
+    "foundry": "寒蝉字型",
+    "year": 2024,
+    "license": { "id": "OFL-1.1", "url": "https://github.com/Warren2060/ChillMovableType/blob/main/LICENSE" },
+    "source": {
+      "homepage": "https://github.com/Warren2060/ChillMovableType",
+      "download": "https://github.com/Warren2060/ChillMovableType/releases"
+    },
+    "webfont": {
+      "provider": "css",
+      "family": "ZX chill-huo-gothic",
+      "css": {
+        "700": "/fonts/chill-huo-gothic/700/result.css"
+      }
+    }
+  },
+  {
+    "id": "plix",
+    "name": { "zh": "Plix普利世", "en": "Plix" },
+    "category": "hei",
+    "alsoIn": [],
+    "tags": [],
+    "weights": [400],
+    "variants": [],
+    "designer": "虎卅泓",
+    "foundry": null,
+    "year": 2024,
+    "license": { "id": "OFL-1.1", "url": "https://github.com/cathree3/Plix/blob/main/LICENSE.txt" },
+    "source": {
+      "homepage": "https://github.com/cathree3/Plix",
+      "download": "https://github.com/cathree3/Plix"
+    },
+    "webfont": {
+      "provider": "css",
+      "family": "Plix",
+      "css": {
+        "400": "/fonts/plix/400/result.css"
+      }
+    }
+  },
+  {
+    "id": "mizuki-gothic",
+    "name": { "zh": "水木黑体", "en": "Mizuki Gothic" },
+    "category": "hei",
+    "alsoIn": [],
+    "tags": [],
+    "weights": [400],
+    "variants": [],
+    "designer": "岛田水木",
+    "foundry": null,
+    "year": 2024,
+    "license": { "id": "IPA", "url": "https://github.com/MEE-Developers/Mizuki-Gothic" },
+    "source": {
+      "homepage": "https://github.com/MEE-Developers/Mizuki-Gothic",
+      "download": "https://github.com/MEE-Developers/Mizuki-Gothic/releases"
+    },
+    "webfont": {
+      "provider": "css",
+      "family": "ZX mizuki-gothic",
+      "css": {
+        "400": "/fonts/mizuki-gothic/400/result.css"
+      }
+    }
+  },
+  {
+    "id": "miorning-goupa-hei",
+    "name": { "zh": "喵咛狗爬黑", "en": "Miorning Goupa Hei" },
+    "category": "display",
+    "alsoIn": ["hei"],
+    "tags": ["cute"],
+    "weights": [400],
+    "variants": [],
+    "designer": "喵咛（MIORNING）",
+    "foundry": null,
+    "year": 2026,
+    "license": { "id": "OFL-1.1", "url": "https://github.com/miorning/miorning-goupahei" },
+    "source": {
+      "homepage": "https://github.com/miorning/miorning-goupahei",
+      "download": "https://github.com/miorning/miorning-goupahei/releases"
+    },
+    "webfont": {
+      "provider": "css",
+      "family": "Miorning Goupa Hei",
+      "css": {
+        "400": "/fonts/miorning-goupa-hei/400/result.css"
+      }
+    }
+  },
+  {
+    "id": "concise-pixel-10",
+    "name": { "zh": "精简像素体 10", "en": "ConcisePixel 10" },
+    "category": "display",
+    "alsoIn": ["hei"],
+    "tags": ["pixel"],
+    "weights": [400],
+    "variants": [],
+    "designer": "yzdnn",
+    "foundry": null,
+    "year": 2026,
+    "license": { "id": "OFL-1.1", "url": "https://github.com/yzdnn/ConcisePixel-10" },
+    "source": {
+      "homepage": "https://github.com/yzdnn/ConcisePixel-10",
+      "download": "https://github.com/yzdnn/ConcisePixel-10/releases"
+    },
+    "webfont": {
+      "provider": "css",
+      "family": "ZX concise-pixel-10",
+      "css": {
+        "400": "/fonts/concise-pixel-10/400/result.css"
+      }
+    }
+  },
+  {
+    "id": "renou-fangsong-16",
+    "name": { "zh": "人偶仿宋 16", "en": "RenOuFangSong 16" },
+    "category": "display",
+    "alsoIn": ["song"],
+    "tags": ["pixel", "fangsong"],
+    "weights": [400],
+    "variants": [],
+    "designer": "yzdnn",
+    "foundry": null,
+    "year": 2025,
+    "license": { "id": "OFL-1.1", "url": "https://github.com/yzdnn/RenOuFangSong-16/blob/main/OFL.txt" },
+    "source": {
+      "homepage": "https://github.com/yzdnn/RenOuFangSong-16",
+      "download": "https://github.com/yzdnn/RenOuFangSong-16/releases"
+    },
+    "webfont": {
+      "provider": "css",
+      "family": "RenOuFangSong 16",
+      "css": {
+        "400": "/fonts/renou-fangsong-16/400/result.css"
+      }
+    }
+  },
+  {
+    "id": "clfn-16x",
+    "name": { "zh": "粗柳坊新16x", "en": "CLFN 16x" },
+    "category": "display",
+    "alsoIn": ["song"],
+    "tags": ["pixel"],
+    "weights": [400],
+    "variants": [],
+    "designer": "diaowinner（DWNfonts）",
+    "foundry": null,
+    "year": 2024,
+    "license": { "id": "CC-BY-SA", "url": "https://github.com/DWNfonts/CLFN" },
+    "source": {
+      "homepage": "https://github.com/DWNfonts/CLFN",
+      "download": "https://github.com/DWNfonts/CLFN/releases"
+    },
+    "webfont": {
+      "provider": "css",
+      "family": "CLFN 16x",
+      "css": {
+        "400": "/fonts/clfn-16x/400/result.css"
+      }
+    }
+  },
+  {
+    "id": "chusung",
+    "name": { "zh": "粗宋", "en": "Chusung 16" },
+    "category": "display",
+    "alsoIn": ["song"],
+    "tags": ["pixel"],
+    "weights": [400],
+    "variants": [],
+    "designer": "diaowinner（DWNfonts）",
+    "foundry": null,
+    "year": 2021,
+    "license": { "id": "CC-BY-SA", "url": "https://int10h.org/oldschool-pc-fonts/readme/#legal_stuff" },
+    "source": {
+      "homepage": "https://diaowinner.itch.io/chusung",
+      "download": "https://diaowinner.itch.io/chusung"
+    },
+    "webfont": {
+      "provider": "css",
+      "family": "Chusung 16",
+      "css": {
+        "400": "/fonts/chusung/400/result.css"
+      }
+    }
   }
 ]

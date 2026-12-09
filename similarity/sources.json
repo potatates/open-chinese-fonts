@@ -4439,5 +4439,1341 @@
         "file": "DingTalkJinBuTi.ttf"
       }
     }
+  },
+  "swei-dart-sans": {
+    "url": "https://raw.githubusercontent.com/max32002/swei-dart-sans/master/CJK%20SC/SweiDartSansCJKsc-Regular.ttf",
+    "file": "SweiDartSansCJKsc-Regular.ttf",
+    "web": {
+      "300": {
+        "url": "https://raw.githubusercontent.com/max32002/swei-dart-sans/master/CJK%20SC/SweiDartSansCJKsc-Light.ttf",
+        "file": "SweiDartSansCJKsc-Light.ttf"
+      },
+      "400": {
+        "url": "https://raw.githubusercontent.com/max32002/swei-dart-sans/master/CJK%20SC/SweiDartSansCJKsc-Regular.ttf",
+        "file": "SweiDartSansCJKsc-Regular.ttf"
+      },
+      "700": {
+        "url": "https://raw.githubusercontent.com/max32002/swei-dart-sans/master/CJK%20SC/SweiDartSansCJKsc-Bold.ttf",
+        "file": "SweiDartSansCJKsc-Bold.ttf"
+      }
+    }
+  },
+  "nyan-block": {
+    "url": "https://github.com/MCNeko-Forum/NyanBlockFont/releases/download/v0.020/NyanBlockFont-Light.ttf",
+    "file": "NyanBlockFont-Light.ttf",
+    "web": {
+      "300": {
+        "url": "https://github.com/MCNeko-Forum/NyanBlockFont/releases/download/v0.020/NyanBlockFont-Light.ttf",
+        "file": "NyanBlockFont-Light.ttf"
+      }
+    }
+  },
+  "jinzishe-zhenhao": {
+    "url": "https://gitee.com/wangh53985/typeface_open_font/raw/master/JinzisheZhenhao-Bold.zip",
+    "file": "JinzisheZhenhao-Bold.otf",
+    "member": "JinzisheZhenhao-Bold.otf",
+    "web": {
+      "700": {
+        "url": "https://gitee.com/wangh53985/typeface_open_font/raw/master/JinzisheZhenhao-Bold.zip",
+        "file": "JinzisheZhenhao-Bold.otf",
+        "member": "JinzisheZhenhao-Bold.otf"
+      }
+    }
+  },
+  "jinzishe-dezheng": {
+    "url": "https://gitee.com/wangh53985/typeface_open_font/raw/master/JinzisheDezheng-Regular.zip",
+    "file": "JinzisheDezheng-Regular.otf",
+    "member": "JinzisheDezheng-Regular.otf",
+    "web": {
+      "400": {
+        "url": "https://gitee.com/wangh53985/typeface_open_font/raw/master/JinzisheDezheng-Regular.zip",
+        "file": "JinzisheDezheng-Regular.otf",
+        "member": "JinzisheDezheng-Regular.otf"
+      }
+    }
+  },
+  "jinzishe-bianzheng": {
+    "url": "https://gitee.com/wangh53985/typeface_open_font/raw/master/JinzisheBianzheng-Regular.zip",
+    "file": "JinzisheBianzheng-Regular.ttf",
+    "member": "JinzisheBianzheng-Regular.ttf",
+    "web": {
+      "400": {
+        "url": "https://gitee.com/wangh53985/typeface_open_font/raw/master/JinzisheBianzheng-Regular.zip",
+        "file": "JinzisheBianzheng-Regular.ttf",
+        "member": "JinzisheBianzheng-Regular.ttf"
+      }
+    }
+  },
+  "shanggu-sans": {
+    "url": "https://github.com/GuiWonder/Shanggu/releases/download/1.028/ShangguSansTTFs.7z",
+    "file": "ShangguSansSC-Regular.ttf",
+    "member": "ShangguSansSC-Regular.ttf",
+    "web": {
+      "300": {
+        "url": "https://github.com/GuiWonder/Shanggu/releases/download/1.028/ShangguSansTTFs.7z",
+        "file": "ShangguSansSC-Light.ttf",
+        "member": "ShangguSansSC-Light.ttf"
+      },
+      "400": {
+        "url": "https://github.com/GuiWonder/Shanggu/releases/download/1.028/ShangguSansTTFs.7z",
+        "file": "ShangguSansSC-Regular.ttf",
+        "member": "ShangguSansSC-Regular.ttf"
+      },
+      "700": {
+        "url": "https://github.com/GuiWonder/Shanggu/releases/download/1.028/ShangguSansTTFs.7z",
+        "file": "ShangguSansSC-Bold.ttf",
+        "member": "ShangguSansSC-Bold.ttf"
+      }
+    }
+  },
+  "shanggu-serif": {
+    "url": "https://github.com/GuiWonder/Shanggu/releases/download/1.028/ShangguSerifTTFs.7z",
+    "file": "ShangguSerifSC-Regular.ttf",
+    "member": "ShangguSerifSC-Regular.ttf",
+    "web": {
+      "300": {
+        "url": "https://github.com/GuiWonder/Shanggu/releases/download/1.028/ShangguSerifTTFs.7z",
+        "file": "ShangguSerifSC-Light.ttf",
+        "member": "ShangguSerifSC-Light.ttf"
+      },
+      "400": {
+        "url": "https://github.com/GuiWonder/Shanggu/releases/download/1.028/ShangguSerifTTFs.7z",
+        "file": "ShangguSerifSC-Regular.ttf",
+        "member": "ShangguSerifSC-Regular.ttf"
+      },
+      "700": {
+        "url": "https://github.com/GuiWonder/Shanggu/releases/download/1.028/ShangguSerifTTFs.7z",
+        "file": "ShangguSerifSC-Bold.ttf",
+        "member": "ShangguSerifSC-Bold.ttf"
+      }
+    }
+  },
+  "genyo-gothic": {
+    "url": "https://github.com/ButTaiwan/genyog-font/releases/download/v2.100/GenYoGothic2-ttc.zip",
+    "file": "GenYoGothic2TC-R.ttf",
+    "member": "GenYoGothic2-R.ttc",
+    "ttcIndex": 1,
+    "web": {
+      "300": {
+        "url": "https://github.com/ButTaiwan/genyog-font/releases/download/v2.100/GenYoGothic2-ttc.zip",
+        "file": "GenYoGothic2TC-L.ttf",
+        "member": "GenYoGothic2-L.ttc",
+        "ttcIndex": 1
+      },
+      "400": {
+        "url": "https://github.com/ButTaiwan/genyog-font/releases/download/v2.100/GenYoGothic2-ttc.zip",
+        "file": "GenYoGothic2TC-R.ttf",
+        "member": "GenYoGothic2-R.ttc",
+        "ttcIndex": 1
+      },
+      "700": {
+        "url": "https://github.com/ButTaiwan/genyog-font/releases/download/v2.100/GenYoGothic2-ttc.zip",
+        "file": "GenYoGothic2TC-B.ttf",
+        "member": "GenYoGothic2-B.ttc",
+        "ttcIndex": 1
+      }
+    }
+  },
+  "genyo-min": {
+    "url": "https://github.com/ButTaiwan/genyo-font/releases/download/v2.100/GenYoMin2-ttc.zip",
+    "file": "GenYoMin2TC-R.ttf",
+    "member": "GenYoMin2-R.ttc",
+    "ttcIndex": 1,
+    "web": {
+      "300": {
+        "url": "https://github.com/ButTaiwan/genyo-font/releases/download/v2.100/GenYoMin2-ttc.zip",
+        "file": "GenYoMin2TC-L.ttf",
+        "member": "GenYoMin2-L.ttc",
+        "ttcIndex": 1
+      },
+      "400": {
+        "url": "https://github.com/ButTaiwan/genyo-font/releases/download/v2.100/GenYoMin2-ttc.zip",
+        "file": "GenYoMin2TC-R.ttf",
+        "member": "GenYoMin2-R.ttc",
+        "ttcIndex": 1
+      },
+      "700": {
+        "url": "https://github.com/ButTaiwan/genyo-font/releases/download/v2.100/GenYoMin2-ttc.zip",
+        "file": "GenYoMin2TC-B.ttf",
+        "member": "GenYoMin2-B.ttc",
+        "ttcIndex": 1
+      }
+    }
+  },
+  "shanwei-zhouhei-16": {
+    "url": "https://github.com/yzdnn/ShanWeiZhouHei-16/releases/download/v1.0.0/ShanWeiZhouHei-16.ttf",
+    "file": "ShanWeiZhouHei-16.ttf",
+    "rfn": true,
+    "web": {
+      "400": {
+        "url": "https://github.com/yzdnn/ShanWeiZhouHei-16/releases/download/v1.0.0/ShanWeiZhouHei-16.ttf",
+        "file": "ShanWeiZhouHei-16.ttf"
+      }
+    }
+  },
+  "vonwaon-bitmap": {
+    "url": "https://timothyqiu.itch.io/vonwaon-bitmap/vonwaon-bitmap.ttf.zip",
+    "file": "VonwaonBitmap-16px.ttf",
+    "member": "VonwaonBitmap-16px.ttf",
+    "web": {
+      "400": {
+        "url": "https://timothyqiu.itch.io/vonwaon-bitmap/vonwaon-bitmap.ttf.zip",
+        "file": "VonwaonBitmap-16px.ttf",
+        "member": "VonwaonBitmap-16px.ttf"
+      }
+    }
+  },
+  "lantern-ming": {
+    "url": "https://github.com/GuiWonder/LanternMing/releases/download/1.04/LanternMing.zip",
+    "file": "LanternMingA.ttf",
+    "member": "LanternMingA.ttf",
+    "web": {
+      "400": {
+        "url": "https://github.com/GuiWonder/LanternMing/releases/download/1.04/LanternMing.zip",
+        "file": "LanternMingA.ttf",
+        "member": "LanternMingA.ttf"
+      }
+    }
+  },
+  "huaying-mincho": {
+    "url": "https://github.com/GuiWonder/HuayingMincho/releases/download/1.017/HuayingMincho.7z",
+    "file": "HuayingMinchoClassic.ttf",
+    "member": "HuayingMinchoClassic.ttf",
+    "rfn": true,
+    "web": {
+      "400": {
+        "url": "https://github.com/GuiWonder/HuayingMincho/releases/download/1.017/HuayingMincho.7z",
+        "file": "HuayingMinchoClassic.ttf",
+        "member": "HuayingMinchoClassic.ttf"
+      }
+    }
+  },
+  "dream-han-serif": {
+    "url": "https://github.com/Pal3love/dream-han-cjk/releases/download/dream-3.03-sans-2.005-serif-2.003/DreamHanSerifCN.zip",
+    "file": "DreamHanSerifCN-W7.ttf",
+    "web": {
+      "400": {
+        "url": "https://github.com/Pal3love/dream-han-cjk/releases/download/dream-3.03-sans-2.005-serif-2.003/DreamHanSerifCN.zip",
+        "file": "DreamHanSerifCN-W7.ttf",
+        "member": "DreamHanSerifCN-W7.ttf",
+        "repair": true
+      }
+    },
+    "member": "DreamHanSerifCN-W7.ttf",
+    "repair": true
+  },
+  "xinyugong-ziyou-song": {
+    "url": "https://oss.maoken.com/%E7%8C%AB%E5%95%83%E5%AD%97%E4%BD%93/%E4%B8%AD%E5%9B%BD%E5%A4%A7%E9%99%86/%E6%96%B0%E6%84%9A%E5%85%AC%E8%87%AA%E7%94%B1%E5%AE%8B1.10_%E7%8C%AB%E5%95%83%E7%BD%91.zip",
+    "file": "xinyugong-ziyou-song-400.ttf",
+    "web": {
+      "400": {
+        "url": "https://oss.maoken.com/%E7%8C%AB%E5%95%83%E5%AD%97%E4%BD%93/%E4%B8%AD%E5%9B%BD%E5%A4%A7%E9%99%86/%E6%96%B0%E6%84%9A%E5%85%AC%E8%87%AA%E7%94%B1%E5%AE%8B1.10_%E7%8C%AB%E5%95%83%E7%BD%91.zip",
+        "file": "xinyugong-ziyou-song-400.ttf",
+        "member": "新愚公自由宋-R.ttf",
+        "headers": {
+          "Referer": "https://www.maoken.com/"
+        }
+      }
+    },
+    "member": "新愚公自由宋-R.ttf",
+    "headers": {
+      "Referer": "https://www.maoken.com/"
+    }
+  },
+  "dream-han-sans": {
+    "url": "https://github.com/Pal3love/dream-han-cjk/releases/download/dream-3.03-sans-2.005-serif-2.003/DreamHanSansCN.zip",
+    "file": "DreamHanSansCN-W8.ttf",
+    "web": {
+      "400": {
+        "url": "https://github.com/Pal3love/dream-han-cjk/releases/download/dream-3.03-sans-2.005-serif-2.003/DreamHanSansCN.zip",
+        "file": "DreamHanSansCN-W8.ttf",
+        "member": "DreamHanSansCN-W8.ttf",
+        "repair": true
+      }
+    },
+    "member": "DreamHanSansCN-W8.ttf",
+    "repair": true
+  },
+  "judou-sans": {
+    "url": "https://github.com/JudouEco/JudouSans/releases/download/v3.0.0/JudouSans-TTF-Hans-Unhinted.zip",
+    "file": "JudouSansHans-Regular.ttf",
+    "web": {
+      "400": {
+        "url": "https://github.com/JudouEco/JudouSans/releases/download/v3.0.0/JudouSans-TTF-Hans-Unhinted.zip",
+        "file": "JudouSansHans-Regular.ttf",
+        "member": "JudouSansHans-Regular.ttf"
+      }
+    },
+    "member": "JudouSansHans-Regular.ttf"
+  },
+  "shanggu-mono": {
+    "url": "https://github.com/GuiWonder/Shanggu/releases/download/1.028/ShangguMonoTTFs.7z",
+    "file": "ShangguMonoSC-Regular.ttf",
+    "web": {
+      "400": {
+        "url": "https://github.com/GuiWonder/Shanggu/releases/download/1.028/ShangguMonoTTFs.7z",
+        "file": "ShangguMonoSC-Regular.ttf",
+        "member": "ShangguMonoSC-Regular.ttf"
+      }
+    },
+    "member": "ShangguMonoSC-Regular.ttf"
+  },
+  "sarasa-gothic": {
+    "url": "https://github.com/be5invis/Sarasa-Gothic/releases/download/v1.0.44/SarasaGothicSC-TTF-Unhinted-1.0.44.7z",
+    "file": "SarasaGothicSC-Regular.ttf",
+    "web": {
+      "400": {
+        "url": "https://github.com/be5invis/Sarasa-Gothic/releases/download/v1.0.44/SarasaGothicSC-TTF-Unhinted-1.0.44.7z",
+        "file": "SarasaGothicSC-Regular.ttf",
+        "member": "SarasaGothicSC-Regular.ttf"
+      }
+    },
+    "member": "SarasaGothicSC-Regular.ttf"
+  },
+  "milky-han-mono": {
+    "url": "https://github.com/milky-han/mhm/releases/download/v0.1.1/milky-cn-minimal-0.1.1.7z",
+    "file": "milky-mono-cn-regular.ttf",
+    "web": {
+      "400": {
+        "url": "https://github.com/milky-han/mhm/releases/download/v0.1.1/milky-cn-minimal-0.1.1.7z",
+        "file": "milky-mono-cn-regular.ttf",
+        "member": "ttf/milky-mono-cn-regular.ttf"
+      }
+    },
+    "member": "ttf/milky-mono-cn-regular.ttf"
+  },
+  "jiangcheng-hei": {
+    "url": "https://oss.maoken.com/%E7%8C%AB%E5%95%83%E5%AD%97%E4%BD%93/%E4%B8%AD%E5%9B%BD%E5%A4%A7%E9%99%86/%E6%B1%9F%E5%9F%8E%E9%BB%91%E4%BD%932.1_%E7%8C%AB%E5%95%83%E7%BD%91.zip",
+    "file": "jiangcheng-hei-400.ttf",
+    "web": {
+      "400": {
+        "url": "https://oss.maoken.com/%E7%8C%AB%E5%95%83%E5%AD%97%E4%BD%93/%E4%B8%AD%E5%9B%BD%E5%A4%A7%E9%99%86/%E6%B1%9F%E5%9F%8E%E9%BB%91%E4%BD%932.1_%E7%8C%AB%E5%95%83%E7%BD%91.zip",
+        "file": "jiangcheng-hei-400.ttf",
+        "member": "江城黑体 400W.ttf",
+        "headers": {
+          "Referer": "https://www.maoken.com/"
+        }
+      }
+    },
+    "member": "江城黑体 400W.ttf",
+    "headers": {
+      "Referer": "https://www.maoken.com/"
+    }
+  },
+  "nowar-sans": {
+    "url": "https://github.com/nowar-fonts/Nowar-Sans/releases/download/v1.0.1/NowarSans-Bliz-400-1.0.1.7z",
+    "file": "nowar-sans-400.ttf",
+    "rfn": true,
+    "web": {
+      "400": {
+        "url": "https://github.com/nowar-fonts/Nowar-Sans/releases/download/v1.0.1/NowarSans-Bliz-400-1.0.1.7z",
+        "file": "nowar-sans-400.ttf",
+        "member": "2002.ttf"
+      }
+    },
+    "member": "2002.ttf"
+  },
+  "nowar-neo-sans": {
+    "url": "https://github.com/nowar-fonts/Nowar-Neo-Sans/releases/download/v0.8.0/NowarNeoSans-Bliz-400-0.8.0.7z",
+    "file": "nowar-neo-sans-400.ttf",
+    "rfn": true,
+    "web": {
+      "400": {
+        "url": "https://github.com/nowar-fonts/Nowar-Neo-Sans/releases/download/v0.8.0/NowarNeoSans-Bliz-400-0.8.0.7z",
+        "file": "nowar-neo-sans-400.ttf",
+        "member": "ARKai_C.ttf"
+      }
+    },
+    "member": "ARKai_C.ttf"
+  },
+  "nowar-cnc": {
+    "url": "https://github.com/nowar-fonts/Nowar-CnC/releases/download/v0.2.1/NowarCnC-GB-400-0.2.1.7z",
+    "file": "nowar-cnc-400.ttf",
+    "rfn": true,
+    "web": {
+      "400": {
+        "url": "https://github.com/nowar-fonts/Nowar-CnC/releases/download/v0.2.1/NowarCnC-GB-400-0.2.1.7z",
+        "file": "nowar-cnc-400.ttf",
+        "member": "bHEI00M.ttf"
+      }
+    },
+    "member": "bHEI00M.ttf"
+  },
+  "dinglie-huoban": {
+    "url": "https://oss.maoken.com/%E7%8C%AB%E5%95%83%E5%AD%97%E4%BD%93/%E4%B8%AD%E5%9B%BD%E5%A4%A7%E9%99%86/%E9%BC%8E%E7%8C%8E%E4%BC%99%E4%BC%B4%E4%BD%93_%E7%8C%AB%E5%95%83%E7%BD%91.zip",
+    "file": "dinglie-huoban-400.ttf",
+    "member": "dingliehuobanfont20241217.ttf",
+    "headers": {
+      "Referer": "https://www.maoken.com/"
+    },
+    "web": {
+      "400": {
+        "url": "https://oss.maoken.com/%E7%8C%AB%E5%95%83%E5%AD%97%E4%BD%93/%E4%B8%AD%E5%9B%BD%E5%A4%A7%E9%99%86/%E9%BC%8E%E7%8C%8E%E4%BC%99%E4%BC%B4%E4%BD%93_%E7%8C%AB%E5%95%83%E7%BD%91.zip",
+        "file": "dinglie-huoban-400.ttf",
+        "member": "dingliehuobanfont20241217.ttf",
+        "headers": {
+          "Referer": "https://www.maoken.com/"
+        }
+      }
+    }
+  },
+  "dinglie-nuoyan": {
+    "url": "https://oss.maoken.com/%E7%8C%AB%E5%95%83%E5%AD%97%E4%BD%93/%E4%B8%AD%E5%9B%BD%E5%A4%A7%E9%99%86/%E9%BC%8E%E7%8C%8E%E8%AF%BA%E8%A8%80%E4%BD%93_%E7%8C%AB%E5%95%83%E7%BD%91.zip",
+    "file": "dinglie-nuoyan-400.ttf",
+    "member": "dinglienuoyanfont20250330.ttf",
+    "headers": {
+      "Referer": "https://www.maoken.com/"
+    },
+    "web": {
+      "400": {
+        "url": "https://oss.maoken.com/%E7%8C%AB%E5%95%83%E5%AD%97%E4%BD%93/%E4%B8%AD%E5%9B%BD%E5%A4%A7%E9%99%86/%E9%BC%8E%E7%8C%8E%E8%AF%BA%E8%A8%80%E4%BD%93_%E7%8C%AB%E5%95%83%E7%BD%91.zip",
+        "file": "dinglie-nuoyan-400.ttf",
+        "member": "dinglienuoyanfont20250330.ttf",
+        "headers": {
+          "Referer": "https://www.maoken.com/"
+        }
+      }
+    }
+  },
+  "shanggu-round": {
+    "url": "https://github.com/GuiWonder/Shanggu/releases/download/1.028/ShangguRoundTTFs.7z",
+    "file": "ShangguRoundSC-Regular.ttf",
+    "web": {
+      "400": {
+        "url": "https://github.com/GuiWonder/Shanggu/releases/download/1.028/ShangguRoundTTFs.7z",
+        "file": "ShangguRoundSC-Regular.ttf",
+        "member": "ShangguRoundSC-Regular.ttf"
+      }
+    },
+    "member": "ShangguRoundSC-Regular.ttf"
+  },
+  "nowar-rounded": {
+    "url": "https://github.com/nowar-fonts/Nowar-Rounded/releases/download/v0.3.0/NowarRounded-Bliz-400-0.3.0.7z",
+    "file": "nowar-rounded-400.ttf",
+    "rfn": true,
+    "web": {
+      "400": {
+        "url": "https://github.com/nowar-fonts/Nowar-Rounded/releases/download/v0.3.0/NowarRounded-Bliz-400-0.3.0.7z",
+        "file": "nowar-rounded-400.ttf",
+        "member": "2002.ttf"
+      }
+    },
+    "member": "2002.ttf"
+  },
+  "moonstars-kai": {
+    "url": "https://github.com/GuiWonder/MoonStarsKai/releases/download/1.105/MoonStarsKaiTTF.7z",
+    "file": "MoonStarsKai-Regular.ttf",
+    "web": {
+      "400": {
+        "url": "https://github.com/GuiWonder/MoonStarsKai/releases/download/1.105/MoonStarsKaiTTF.7z",
+        "file": "MoonStarsKai-Regular.ttf",
+        "member": "MoonStarsKai-Regular.ttf"
+      }
+    },
+    "member": "MoonStarsKai-Regular.ttf"
+  },
+  "goosequill-kai": {
+    "url": "https://github.com/ickb2u/GoosequillKai/releases/download/v1.200/GoosequillKai-Regular.ttf",
+    "file": "GoosequillKai-Regular.ttf",
+    "web": {
+      "400": {
+        "url": "https://github.com/ickb2u/GoosequillKai/releases/download/v1.200/GoosequillKai-Regular.ttf",
+        "file": "GoosequillKai-Regular.ttf"
+      }
+    }
+  },
+  "guange-kai": {
+    "url": "https://github.com/wainshine/guangeti/releases/download/v1.7.3/GuanGeKai-v1.7.3.zip",
+    "file": "GuanGeKai-Regular.ttf",
+    "member": "GuanGeKai-Regular.ttf",
+    "web": {
+      "400": {
+        "url": "https://github.com/wainshine/guangeti/releases/download/v1.7.3/GuanGeKai-v1.7.3.zip",
+        "file": "GuanGeKai-Regular.ttf",
+        "member": "GuanGeKai-Regular.ttf"
+      }
+    }
+  },
+  "clawd-mono": {
+    "url": "https://github.com/Carlown/Clawd-Mono/releases/download/v1.0/ClawdMono-v1.0.zip",
+    "file": "clawd-mono-400.ttf",
+    "web": {
+      "400": {
+        "url": "https://github.com/Carlown/Clawd-Mono/releases/download/v1.0/ClawdMono-v1.0.zip",
+        "file": "clawd-mono-400.ttf",
+        "member": "ClawdMono[wght].ttf",
+        "instance": {
+          "wght": 400
+        }
+      }
+    },
+    "member": "ClawdMono[wght].ttf",
+    "instance": {
+      "wght": 400
+    }
+  },
+  "xixi-xiguan": {
+    "url": "https://oss.maoken.com/%E7%8C%AB%E5%95%83%E5%AD%97%E4%BD%93/%E4%B8%AD%E5%9B%BD%E5%A4%A7%E9%99%86/%E5%90%B8%E7%AE%A1%E4%BD%93_%E7%8C%AB%E5%95%83%E7%BD%91.zip",
+    "file": "xixi-xiguan-400.otf",
+    "member": "吸管体-7838.otf",
+    "headers": {
+      "Referer": "https://www.maoken.com/"
+    },
+    "web": {
+      "400": {
+        "url": "https://oss.maoken.com/%E7%8C%AB%E5%95%83%E5%AD%97%E4%BD%93/%E4%B8%AD%E5%9B%BD%E5%A4%A7%E9%99%86/%E5%90%B8%E7%AE%A1%E4%BD%93_%E7%8C%AB%E5%95%83%E7%BD%91.zip",
+        "file": "xixi-xiguan-400.otf",
+        "member": "吸管体-7838.otf",
+        "headers": {
+          "Referer": "https://www.maoken.com/"
+        }
+      }
+    }
+  },
+  "xixi-bangbang": {
+    "url": "https://oss.maoken.com/%E7%8C%AB%E5%95%83%E5%AD%97%E4%BD%93/%E4%B8%AD%E5%9B%BD%E5%A4%A7%E9%99%86/%E6%A3%92%E6%A3%92%E4%BD%93_%E7%8C%AB%E5%95%83%E7%BD%91.zip",
+    "file": "xixi-bangbang-400.otf",
+    "member": "棒棒体-6638.otf",
+    "headers": {
+      "Referer": "https://www.maoken.com/"
+    },
+    "web": {
+      "400": {
+        "url": "https://oss.maoken.com/%E7%8C%AB%E5%95%83%E5%AD%97%E4%BD%93/%E4%B8%AD%E5%9B%BD%E5%A4%A7%E9%99%86/%E6%A3%92%E6%A3%92%E4%BD%93_%E7%8C%AB%E5%95%83%E7%BD%91.zip",
+        "file": "xixi-bangbang-400.otf",
+        "member": "棒棒体-6638.otf",
+        "headers": {
+          "Referer": "https://www.maoken.com/"
+        }
+      }
+    }
+  },
+  "xixi-xiaoya": {
+    "url": "https://oss.maoken.com/%E7%8C%AB%E5%95%83%E5%AD%97%E4%BD%93/%E4%B8%AD%E5%9B%BD%E5%A4%A7%E9%99%86/%E5%B0%8F%E8%8A%BD%E4%BD%93_%E7%8C%AB%E5%95%83%E7%BD%91.zip",
+    "file": "xixi-xiaoya-400.otf",
+    "member": "小芽体-4211.otf",
+    "headers": {
+      "Referer": "https://www.maoken.com/"
+    },
+    "web": {
+      "400": {
+        "url": "https://oss.maoken.com/%E7%8C%AB%E5%95%83%E5%AD%97%E4%BD%93/%E4%B8%AD%E5%9B%BD%E5%A4%A7%E9%99%86/%E5%B0%8F%E8%8A%BD%E4%BD%93_%E7%8C%AB%E5%95%83%E7%BD%91.zip",
+        "file": "xixi-xiaoya-400.otf",
+        "member": "小芽体-4211.otf",
+        "headers": {
+          "Referer": "https://www.maoken.com/"
+        }
+      }
+    }
+  },
+  "xixi-renzhen": {
+    "url": "https://oss.maoken.com/%E7%8C%AB%E5%95%83%E5%AD%97%E4%BD%93/%E4%B8%AD%E5%9B%BD%E5%A4%A7%E9%99%86/%E8%AE%A4%E7%9C%9F%E4%BD%93_%E7%8C%AB%E5%95%83%E7%BD%91.zip",
+    "file": "xixi-renzhen-400.otf",
+    "member": "认真体-7771.otf",
+    "headers": {
+      "Referer": "https://www.maoken.com/"
+    },
+    "web": {
+      "400": {
+        "url": "https://oss.maoken.com/%E7%8C%AB%E5%95%83%E5%AD%97%E4%BD%93/%E4%B8%AD%E5%9B%BD%E5%A4%A7%E9%99%86/%E8%AE%A4%E7%9C%9F%E4%BD%93_%E7%8C%AB%E5%95%83%E7%BD%91.zip",
+        "file": "xixi-renzhen-400.otf",
+        "member": "认真体-7771.otf",
+        "headers": {
+          "Referer": "https://www.maoken.com/"
+        }
+      }
+    }
+  },
+  "dinglie-xida": {
+    "url": "https://oss.maoken.com/%E7%8C%AB%E5%95%83%E5%AD%97%E4%BD%93/%E4%B8%AD%E5%9B%BD%E5%A4%A7%E9%99%86/%E9%BC%8E%E7%8C%8E%E8%A5%BF%E5%A4%A7%E4%BD%93_%E7%8C%AB%E5%95%83%E7%BD%91.zip",
+    "file": "dinglie-xida-400.ttf",
+    "member": "dingliexidafont (20250329V2).ttf",
+    "headers": {
+      "Referer": "https://www.maoken.com/"
+    },
+    "web": {
+      "400": {
+        "url": "https://oss.maoken.com/%E7%8C%AB%E5%95%83%E5%AD%97%E4%BD%93/%E4%B8%AD%E5%9B%BD%E5%A4%A7%E9%99%86/%E9%BC%8E%E7%8C%8E%E8%A5%BF%E5%A4%A7%E4%BD%93_%E7%8C%AB%E5%95%83%E7%BD%91.zip",
+        "file": "dinglie-xida-400.ttf",
+        "member": "dingliexidafont (20250329V2).ttf",
+        "headers": {
+          "Referer": "https://www.maoken.com/"
+        }
+      }
+    }
+  },
+  "dinglie-kejia": {
+    "url": "https://oss.maoken.com/%E7%8C%AB%E5%95%83%E5%AD%97%E4%BD%93/%E4%B8%AD%E5%9B%BD%E5%A4%A7%E9%99%86/%E9%BC%8E%E7%8C%8E%E5%AE%A2%E5%AE%B6%E4%BD%93_%E7%8C%AB%E5%95%83%E7%BD%91.zip",
+    "file": "dinglie-kejia-400.ttf",
+    "member": "鼎猎客家体.ttf",
+    "headers": {
+      "Referer": "https://www.maoken.com/"
+    },
+    "web": {
+      "400": {
+        "url": "https://oss.maoken.com/%E7%8C%AB%E5%95%83%E5%AD%97%E4%BD%93/%E4%B8%AD%E5%9B%BD%E5%A4%A7%E9%99%86/%E9%BC%8E%E7%8C%8E%E5%AE%A2%E5%AE%B6%E4%BD%93_%E7%8C%AB%E5%95%83%E7%BD%91.zip",
+        "file": "dinglie-kejia-400.ttf",
+        "member": "鼎猎客家体.ttf",
+        "headers": {
+          "Referer": "https://www.maoken.com/"
+        }
+      }
+    }
+  },
+  "starlove-sweety": {
+    "url": "https://oss.maoken.com/%E7%8C%AB%E5%95%83%E5%AD%97%E4%BD%93/%E4%B8%AD%E5%9B%BD%E6%B8%AF%E5%8F%B0/%E5%AE%85%E5%9C%A8%E5%AE%B6%E7%B2%89%E6%A2%9D%E7%94%9C1.0_%E7%8C%AB%E5%95%83%E7%BD%91.zip",
+    "file": "starlove-sweety-400.ttf",
+    "member": "宅在家粉條甜.ttf",
+    "headers": {
+      "Referer": "https://www.maoken.com/"
+    },
+    "web": {
+      "400": {
+        "url": "https://oss.maoken.com/%E7%8C%AB%E5%95%83%E5%AD%97%E4%BD%93/%E4%B8%AD%E5%9B%BD%E6%B8%AF%E5%8F%B0/%E5%AE%85%E5%9C%A8%E5%AE%B6%E7%B2%89%E6%A2%9D%E7%94%9C1.0_%E7%8C%AB%E5%95%83%E7%BD%91.zip",
+        "file": "starlove-sweety-400.ttf",
+        "member": "宅在家粉條甜.ttf",
+        "headers": {
+          "Referer": "https://www.maoken.com/"
+        }
+      }
+    }
+  },
+  "starlove-marker": {
+    "url": "https://oss.maoken.com/%E7%8C%AB%E5%95%83%E5%AD%97%E4%BD%93/%E4%B8%AD%E5%9B%BD%E6%B8%AF%E5%8F%B0/%E5%AE%85%E5%9C%A8%E5%AE%B6%E9%BA%A6%E5%85%8B%E7%AC%941.0_%E7%8C%AB%E5%95%83%E7%BD%91.zip",
+    "file": "starlove-marker-400.ttf",
+    "member": "宅在家麥克筆.ttf",
+    "headers": {
+      "Referer": "https://www.maoken.com/"
+    },
+    "web": {
+      "400": {
+        "url": "https://oss.maoken.com/%E7%8C%AB%E5%95%83%E5%AD%97%E4%BD%93/%E4%B8%AD%E5%9B%BD%E6%B8%AF%E5%8F%B0/%E5%AE%85%E5%9C%A8%E5%AE%B6%E9%BA%A6%E5%85%8B%E7%AC%941.0_%E7%8C%AB%E5%95%83%E7%BD%91.zip",
+        "file": "starlove-marker-400.ttf",
+        "member": "宅在家麥克筆.ttf",
+        "headers": {
+          "Referer": "https://www.maoken.com/"
+        }
+      }
+    }
+  },
+  "starlove-pencil": {
+    "url": "https://oss.maoken.com/%E7%8C%AB%E5%95%83%E5%AD%97%E4%BD%93/%E4%B8%AD%E5%9B%BD%E6%B8%AF%E5%8F%B0/%E5%AE%85%E5%9C%A8%E5%AE%B6%E8%87%AA%E5%8A%A8%E7%AC%942.0_%E7%8C%AB%E5%95%83%E7%BD%91.zip",
+    "file": "starlove-pencil-400.ttf",
+    "member": "宅在家自動筆20200605.ttf",
+    "headers": {
+      "Referer": "https://www.maoken.com/"
+    },
+    "web": {
+      "400": {
+        "url": "https://oss.maoken.com/%E7%8C%AB%E5%95%83%E5%AD%97%E4%BD%93/%E4%B8%AD%E5%9B%BD%E6%B8%AF%E5%8F%B0/%E5%AE%85%E5%9C%A8%E5%AE%B6%E8%87%AA%E5%8A%A8%E7%AC%942.0_%E7%8C%AB%E5%95%83%E7%BD%91.zip",
+        "file": "starlove-pencil-400.ttf",
+        "member": "宅在家自動筆20200605.ttf",
+        "headers": {
+          "Referer": "https://www.maoken.com/"
+        }
+      }
+    }
+  },
+  "xinyugong-zhuangjia-song": {
+    "url": "https://oss.maoken.com/%E7%8C%AB%E5%95%83%E5%AD%97%E4%BD%93/%E4%B8%AD%E5%9B%BD%E5%A4%A7%E9%99%86/%E6%96%B0%E6%84%9A%E5%85%AC%E8%A3%85%E7%94%B2%E5%AE%8B_%E7%8C%AB%E5%95%83%E7%BD%91.zip",
+    "file": "xinyugong-zhuangjia-song-700.ttf",
+    "member": "新愚公装甲宋A.ttf",
+    "headers": {
+      "Referer": "https://www.maoken.com/"
+    },
+    "web": {
+      "700": {
+        "url": "https://oss.maoken.com/%E7%8C%AB%E5%95%83%E5%AD%97%E4%BD%93/%E4%B8%AD%E5%9B%BD%E5%A4%A7%E9%99%86/%E6%96%B0%E6%84%9A%E5%85%AC%E8%A3%85%E7%94%B2%E5%AE%8B_%E7%8C%AB%E5%95%83%E7%BD%91.zip",
+        "file": "xinyugong-zhuangjia-song-700.ttf",
+        "member": "新愚公装甲宋A.ttf",
+        "headers": {
+          "Referer": "https://www.maoken.com/"
+        }
+      }
+    }
+  },
+  "xinyugong-mimang": {
+    "url": "https://oss.maoken.com/%E7%8C%AB%E5%95%83%E5%AD%97%E4%BD%93/%E4%B8%AD%E5%9B%BD%E5%A4%A7%E9%99%86/%E6%96%B0%E6%84%9A%E5%85%AC%E8%BF%B7%E8%8C%AB%E4%BD%931.20_%E7%8C%AB%E5%95%83%E7%BD%91.zip",
+    "file": "xinyugong-mimang-400.ttf",
+    "member": "新愚公迷茫体.ttf",
+    "headers": {
+      "Referer": "https://www.maoken.com/"
+    },
+    "web": {
+      "400": {
+        "url": "https://oss.maoken.com/%E7%8C%AB%E5%95%83%E5%AD%97%E4%BD%93/%E4%B8%AD%E5%9B%BD%E5%A4%A7%E9%99%86/%E6%96%B0%E6%84%9A%E5%85%AC%E8%BF%B7%E8%8C%AB%E4%BD%931.20_%E7%8C%AB%E5%95%83%E7%BD%91.zip",
+        "file": "xinyugong-mimang-400.ttf",
+        "member": "新愚公迷茫体.ttf",
+        "headers": {
+          "Referer": "https://www.maoken.com/"
+        }
+      }
+    }
+  },
+  "dinglie-ciwei": {
+    "url": "https://oss.maoken.com/%E7%8C%AB%E5%95%83%E5%AD%97%E4%BD%93/%E4%B8%AD%E5%9B%BD%E5%A4%A7%E9%99%86/%E9%BC%8E%E7%8C%8E%E5%88%BA%E7%8C%AC%E4%BD%93_%E7%8C%AB%E5%95%83%E7%BD%91.zip",
+    "file": "dinglie-ciwei-400.ttf",
+    "member": "dinglieciweifont20250217.ttf",
+    "headers": {
+      "Referer": "https://www.maoken.com/"
+    },
+    "web": {
+      "400": {
+        "url": "https://oss.maoken.com/%E7%8C%AB%E5%95%83%E5%AD%97%E4%BD%93/%E4%B8%AD%E5%9B%BD%E5%A4%A7%E9%99%86/%E9%BC%8E%E7%8C%8E%E5%88%BA%E7%8C%AC%E4%BD%93_%E7%8C%AB%E5%95%83%E7%BD%91.zip",
+        "file": "dinglie-ciwei-400.ttf",
+        "member": "dinglieciweifont20250217.ttf",
+        "headers": {
+          "Referer": "https://www.maoken.com/"
+        }
+      }
+    }
+  },
+  "dinglie-songke": {
+    "url": "https://oss.maoken.com/%E7%8C%AB%E5%95%83%E5%AD%97%E4%BD%93/%E4%B8%AD%E5%9B%BD%E5%A4%A7%E9%99%86/%E9%BC%8E%E7%8C%8E%E5%AE%8B%E5%88%BB%E4%BD%93_%E7%8C%AB%E5%95%83%E7%BD%91.zip",
+    "file": "dinglie-songke-400.ttf",
+    "member": "dingliesongtypeface20241217.ttf",
+    "headers": {
+      "Referer": "https://www.maoken.com/"
+    },
+    "web": {
+      "400": {
+        "url": "https://oss.maoken.com/%E7%8C%AB%E5%95%83%E5%AD%97%E4%BD%93/%E4%B8%AD%E5%9B%BD%E5%A4%A7%E9%99%86/%E9%BC%8E%E7%8C%8E%E5%AE%8B%E5%88%BB%E4%BD%93_%E7%8C%AB%E5%95%83%E7%BD%91.zip",
+        "file": "dinglie-songke-400.ttf",
+        "member": "dingliesongtypeface20241217.ttf",
+        "headers": {
+          "Referer": "https://www.maoken.com/"
+        }
+      }
+    }
+  },
+  "gensen-rounded": {
+    "url": "https://github.com/ButTaiwan/gensen-font/releases/download/v2.100/GenSenRounded2-ttc.zip",
+    "file": "GenSenRounded2TC-R.ttf",
+    "web": {
+      "400": {
+        "url": "https://github.com/ButTaiwan/gensen-font/releases/download/v2.100/GenSenRounded2-ttc.zip",
+        "file": "GenSenRounded2TC-R.ttf",
+        "member": "GenSenRounded2-R.ttc",
+        "ttcIndex": 1
+      }
+    },
+    "member": "GenSenRounded2-R.ttc",
+    "ttcIndex": 1
+  },
+  "genseki-gothic": {
+    "url": "https://github.com/ButTaiwan/genseki-font/releases/download/v2.100/GenSekiGothic2-ttc.zip",
+    "file": "GenSekiGothic2TC-R.ttf",
+    "web": {
+      "400": {
+        "url": "https://github.com/ButTaiwan/genseki-font/releases/download/v2.100/GenSekiGothic2-ttc.zip",
+        "file": "GenSekiGothic2TC-R.ttf",
+        "member": "GenSekiGothic2-R.ttc",
+        "ttcIndex": 1
+      }
+    },
+    "member": "GenSekiGothic2-R.ttc",
+    "ttcIndex": 1
+  },
+  "genryu-min": {
+    "url": "https://github.com/ButTaiwan/genryu-font/releases/download/v2.100/GenRyuMin2-ttc.zip",
+    "file": "GenRyuMin2TC-R.ttf",
+    "web": {
+      "400": {
+        "url": "https://github.com/ButTaiwan/genryu-font/releases/download/v2.100/GenRyuMin2-ttc.zip",
+        "file": "GenRyuMin2TC-R.ttf",
+        "member": "GenRyuMin2-R.ttc",
+        "ttcIndex": 1
+      }
+    },
+    "member": "GenRyuMin2-R.ttc",
+    "ttcIndex": 1
+  },
+  "genwan-min": {
+    "url": "https://github.com/ButTaiwan/genwan-font/releases/download/v2.100/GenWanMin2-ttc.zip",
+    "file": "GenWanMin2TC-R.ttf",
+    "web": {
+      "400": {
+        "url": "https://github.com/ButTaiwan/genwan-font/releases/download/v2.100/GenWanMin2-ttc.zip",
+        "file": "GenWanMin2TC-R.ttf",
+        "member": "GenWanMin2-R.ttc",
+        "ttcIndex": 1
+      }
+    },
+    "member": "GenWanMin2-R.ttc",
+    "ttcIndex": 1
+  },
+  "genki-min": {
+    "url": "https://github.com/ButTaiwan/genyo-font/releases/download/v2.100/GenKiMin2-ttc.zip",
+    "file": "GenKiMin2TC-R.ttf",
+    "web": {
+      "400": {
+        "url": "https://github.com/ButTaiwan/genyo-font/releases/download/v2.100/GenKiMin2-ttc.zip",
+        "file": "GenKiMin2TC-R.ttf",
+        "member": "GenKiMin2-R.ttc",
+        "ttcIndex": 1
+      }
+    },
+    "member": "GenKiMin2-R.ttc",
+    "ttcIndex": 1
+  },
+  "taipei-sans": {
+    "url": "https://oss.maoken.com/%E7%8C%AB%E5%95%83%E5%AD%97%E4%BD%93/%E4%B8%AD%E5%9B%BD%E6%B8%AF%E5%8F%B0/%E5%8F%B0%E5%8C%97%E9%BB%91%E4%BD%93_%E7%8C%AB%E5%95%83%E7%BD%91.zip",
+    "file": "TaipeiSansTCBeta-Regular.ttf",
+    "web": {
+      "400": {
+        "url": "https://oss.maoken.com/%E7%8C%AB%E5%95%83%E5%AD%97%E4%BD%93/%E4%B8%AD%E5%9B%BD%E6%B8%AF%E5%8F%B0/%E5%8F%B0%E5%8C%97%E9%BB%91%E4%BD%93_%E7%8C%AB%E5%95%83%E7%BD%91.zip",
+        "file": "TaipeiSansTCBeta-Regular.ttf",
+        "member": "TaipeiSansTCBeta-Regular.ttf",
+        "headers": {
+          "Referer": "https://www.maoken.com/"
+        }
+      }
+    },
+    "member": "TaipeiSansTCBeta-Regular.ttf",
+    "headers": {
+      "Referer": "https://www.maoken.com/"
+    }
+  },
+  "skel-sans": {
+    "url": "https://github.com/pacpapapa/skel-sans/releases/download/v1.001/SkelSansVanillaW-VariableFont_wght.ttf",
+    "file": "SkelSansVanilla-400.ttf",
+    "rfn": true,
+    "web": {
+      "400": {
+        "url": "https://github.com/pacpapapa/skel-sans/releases/download/v1.001/SkelSansVanillaW-VariableFont_wght.ttf",
+        "file": "SkelSansVanilla-400.ttf",
+        "instance": {
+          "wght": 400
+        }
+      }
+    },
+    "instance": {
+      "wght": 400
+    }
+  },
+  "jyunsaikaai": {
+    "url": "https://github.com/ItMarki/jyunsaikaai/releases/download/v0.3.1/JyunsaiKaai-Regular.ttf",
+    "file": "JyunsaiKaai-Regular.ttf",
+    "web": {
+      "400": {
+        "url": "https://github.com/ItMarki/jyunsaikaai/releases/download/v0.3.1/JyunsaiKaai-Regular.ttf",
+        "file": "JyunsaiKaai-Regular.ttf"
+      }
+    }
+  },
+  "chiron-hei-hk": {
+    "url": "https://raw.githubusercontent.com/chiron-fonts/chiron-hei-hk/release/STATIC_TTF/ChironHeiHK-R.ttf",
+    "file": "ChironHeiHK-R.ttf",
+    "web": {
+      "400": {
+        "url": "https://raw.githubusercontent.com/chiron-fonts/chiron-hei-hk/release/STATIC_TTF/ChironHeiHK-R.ttf",
+        "file": "ChironHeiHK-R.ttf"
+      }
+    }
+  },
+  "chiron-sung-hk": {
+    "url": "https://raw.githubusercontent.com/chiron-fonts/chiron-sung-hk/release/STATIC_TTF/ChironSungHK-R.ttf",
+    "file": "ChironSungHK-R.ttf",
+    "web": {
+      "400": {
+        "url": "https://raw.githubusercontent.com/chiron-fonts/chiron-sung-hk/release/STATIC_TTF/ChironSungHK-R.ttf",
+        "file": "ChironSungHK-R.ttf"
+      }
+    }
+  },
+  "chiron-goround-tc": {
+    "url": "https://raw.githubusercontent.com/chiron-fonts/chiron-go-round-tc/release/STATIC_TTF/ChironGoRoundTC-400R.ttf",
+    "file": "ChironGoRoundTC-400R.ttf",
+    "web": {
+      "400": {
+        "url": "https://raw.githubusercontent.com/chiron-fonts/chiron-go-round-tc/release/STATIC_TTF/ChironGoRoundTC-400R.ttf",
+        "file": "ChironGoRoundTC-400R.ttf"
+      }
+    }
+  },
+  "zev-hei-tc": {
+    "url": "https://raw.githubusercontent.com/chiron-fonts/zev-hei-tc/master/VAR_TTF/ZevHeiTC-N-VF.ttf",
+    "file": "ZevHeiTC-N-400.ttf",
+    "web": {
+      "400": {
+        "url": "https://raw.githubusercontent.com/chiron-fonts/zev-hei-tc/master/VAR_TTF/ZevHeiTC-N-VF.ttf",
+        "file": "ZevHeiTC-N-400.ttf",
+        "instance": {
+          "wght": 400,
+          "wdth": 100,
+          "IDSP": 0
+        }
+      }
+    },
+    "instance": {
+      "wght": 400,
+      "wdth": 100,
+      "IDSP": 0
+    }
+  },
+  "chiukong-gothic": {
+    "url": "https://github.com/ChiuMing-Neko/ChiuKongGothic/releases/download/v.1.300/ChiuKongGothic-M.zip",
+    "file": "ChiuKongGothic-M-Regular.otf",
+    "web": {
+      "400": {
+        "url": "https://github.com/ChiuMing-Neko/ChiuKongGothic/releases/download/v.1.300/ChiuKongGothic-M.zip",
+        "file": "ChiuKongGothic-M-Regular.otf",
+        "member": "ChiuKongGothic-M-Regular.otf"
+      }
+    },
+    "member": "ChiuKongGothic-M-Regular.otf"
+  },
+  "hanamin": {
+    "url": "https://ftp.iij.ad.jp/pub/osdn.jp/hanazono-font/68253/hanazono-20170904.zip",
+    "file": "HanaMinA.ttf",
+    "member": "HanaMinA.ttf",
+    "web": {
+      "400": {
+        "url": "https://ftp.iij.ad.jp/pub/osdn.jp/hanazono-font/68253/hanazono-20170904.zip",
+        "file": "HanaMinA.ttf",
+        "member": "HanaMinA.ttf"
+      }
+    }
+  },
+  "cjkfonts-allseto": {
+    "url": "https://cjkfonts.io/downloadfont?font_id=cjkfonts_001&v=1.11&f=.zip",
+    "file": "cjkFonts_allseto_v1.11.ttf",
+    "member": "cjkFonts_allseto_v1.11.ttf",
+    "headers": {
+      "Referer": "https://cjkfonts.io/blog/cjkfonts_allseto"
+    },
+    "web": {
+      "400": {
+        "url": "https://cjkfonts.io/downloadfont?font_id=cjkfonts_001&v=1.11&f=.zip",
+        "file": "cjkFonts_allseto_v1.11.ttf",
+        "member": "cjkFonts_allseto_v1.11.ttf",
+        "headers": {
+          "Referer": "https://cjkfonts.io/blog/cjkfonts_allseto"
+        }
+      }
+    }
+  },
+  "myuppy-gb": {
+    "url": "https://raw.githubusercontent.com/OpenMandrivaAssociation/fonts-ttf-myuppy/master/myuppygb-medium.ttf",
+    "file": "myuppygb-medium.ttf",
+    "rfn": true,
+    "web": {
+      "400": {
+        "url": "https://raw.githubusercontent.com/OpenMandrivaAssociation/fonts-ttf-myuppy/master/myuppygb-medium.ttf",
+        "file": "myuppygb-medium.ttf"
+      }
+    }
+  },
+  "wd-xl-lubrifont": {
+    "url": "https://github.com/NightFurySL2001/WD-XL-font/releases/download/v2.100/WD-XLLubrifontSC-Regular.otf",
+    "file": "WD-XLLubrifontSC-Regular.otf",
+    "web": {
+      "400": {
+        "url": "https://github.com/NightFurySL2001/WD-XL-font/releases/download/v2.100/WD-XLLubrifontSC-Regular.otf",
+        "file": "WD-XLLubrifontSC-Regular.otf"
+      }
+    }
+  },
+  "ibm-plex-sans-sc": {
+    "url": "https://raw.githubusercontent.com/IBM/plex/222657a016f31e6d913ede88520de7dec84dc81b/packages/plex-sans-sc/fonts/complete/ttf/hinted/IBMPlexSansSC-Regular.ttf",
+    "file": "IBMPlexSansSC-Regular.ttf",
+    "rfn": true,
+    "web": {
+      "400": {
+        "url": "https://raw.githubusercontent.com/IBM/plex/222657a016f31e6d913ede88520de7dec84dc81b/packages/plex-sans-sc/fonts/complete/ttf/hinted/IBMPlexSansSC-Regular.ttf",
+        "file": "IBMPlexSansSC-Regular.ttf"
+      }
+    }
+  },
+  "droid-sans-fallback": {
+    "url": "https://raw.githubusercontent.com/aosp-mirror/platform_frameworks_base/master/data/fonts/DroidSansFallbackFull.ttf",
+    "file": "DroidSansFallbackFull.ttf",
+    "web": {
+      "400": {
+        "url": "https://raw.githubusercontent.com/aosp-mirror/platform_frameworks_base/master/data/fonts/DroidSansFallbackFull.ttf",
+        "file": "DroidSansFallbackFull.ttf"
+      }
+    }
+  },
+  "babelstone-han": {
+    "url": "https://www.babelstone.co.uk/Fonts/Download/BabelStoneHan.zip",
+    "file": "BabelStoneHan.ttf",
+    "member": "BabelStoneHan.ttf",
+    "rfn": true,
+    "web": {
+      "400": {
+        "url": "https://www.babelstone.co.uk/Fonts/Download/BabelStoneHan.zip",
+        "file": "BabelStoneHan.ttf",
+        "member": "BabelStoneHan.ttf"
+      }
+    }
+  },
+  "nnv-lenh-nom": {
+    "url": "https://github.com/nomnaviet/nnv-fonts/releases/download/v9/nnv-fonts-ttf.zip",
+    "file": "NNVLenhNom.ttf",
+    "member": "NNVLenhNom.ttf",
+    "web": {
+      "400": {
+        "url": "https://github.com/nomnaviet/nnv-fonts/releases/download/v9/nnv-fonts-ttf.zip",
+        "file": "NNVLenhNom.ttf",
+        "member": "NNVLenhNom.ttf"
+      }
+    }
+  },
+  "terrarum-sans-bitmap": {
+    "url": "https://github.com/curioustorvald/Terrarum-sans-bitmap/releases/download/v1.16.2/TerrarumSansBitmap.otf",
+    "file": "TerrarumSansBitmap.otf",
+    "rfn": true,
+    "web": {
+      "400": {
+        "url": "https://github.com/curioustorvald/Terrarum-sans-bitmap/releases/download/v1.16.2/TerrarumSansBitmap.otf",
+        "file": "TerrarumSansBitmap.otf"
+      }
+    }
+  },
+  "cascadia-next-sc": {
+    "url": "https://github.com/microsoft/cascadia-code/releases/download/cascadia-next/CascadiaNextSC.wght.ttf",
+    "file": "CascadiaNextSC-400.ttf",
+    "web": {
+      "400": {
+        "url": "https://github.com/microsoft/cascadia-code/releases/download/cascadia-next/CascadiaNextSC.wght.ttf",
+        "file": "CascadiaNextSC-400.ttf",
+        "instance": {
+          "wght": 400
+        }
+      }
+    },
+    "instance": {
+      "wght": 400
+    }
+  },
+  "huayuan-gothic": {
+    "url": "https://github.com/lapomme/huayuan/releases/download/v0.014/Huayuan.Gothic.Regular.ttf",
+    "file": "Huayuan.Gothic.Regular.ttf",
+    "rfn": true,
+    "web": {
+      "400": {
+        "url": "https://github.com/lapomme/huayuan/releases/download/v0.014/Huayuan.Gothic.Regular.ttf",
+        "file": "Huayuan.Gothic.Regular.ttf"
+      }
+    }
+  },
+  "swei-dart-leg": {
+    "url": "https://raw.githubusercontent.com/max32002/swei-dart-leg/master/CJK%20SC/SweiDartLegCJKsc-Regular.ttf",
+    "file": "SweiDartLegCJKsc-Regular.ttf",
+    "web": {
+      "400": {
+        "url": "https://raw.githubusercontent.com/max32002/swei-dart-leg/master/CJK%20SC/SweiDartLegCJKsc-Regular.ttf",
+        "file": "SweiDartLegCJKsc-Regular.ttf"
+      }
+    }
+  },
+  "liansheng-lingguangti": {
+    "url": "https://github.com/kim-wing/liansheng-lingguangti/releases/download/v2.2.14/LianshengLingguangti-2.2.14.zip",
+    "file": "liansheng-lingguangti-400.ttf",
+    "member": "LianshengLingguangti-2.2.14-Variable.ttf",
+    "instance": {
+      "wght": 400
+    },
+    "web": {
+      "400": {
+        "url": "https://github.com/kim-wing/liansheng-lingguangti/releases/download/v2.2.14/LianshengLingguangti-2.2.14.zip",
+        "file": "liansheng-lingguangti-400.ttf",
+        "member": "LianshengLingguangti-2.2.14-Variable.ttf",
+        "instance": {
+          "wght": 400
+        }
+      }
+    }
+  },
+  "acy": {
+    "url": "https://github.com/lxfly2000/Acy-Font/releases/download/1.6/Acy-Font.7z",
+    "file": "acy-400.otf",
+    "rfn": true,
+    "web": {
+      "400": {
+        "url": "https://github.com/lxfly2000/Acy-Font/releases/download/1.6/Acy-Font.7z",
+        "file": "acy-400.otf",
+        "member": "Acy-Regular.otf"
+      }
+    },
+    "member": "Acy-Regular.otf"
+  },
+  "chill-longcang-kai": {
+    "url": "https://github.com/Warren2060/ChillCalligraphy/releases/download/LongCangv3.52/ChillLongCangKai_v3.520.zip",
+    "file": "chill-longcang-kai-400.otf",
+    "web": {
+      "400": {
+        "url": "https://github.com/Warren2060/ChillCalligraphy/releases/download/LongCangv3.52/ChillLongCangKai_v3.520.zip",
+        "file": "chill-longcang-kai-400.otf",
+        "member": "ChillLongCangKai_Regular.otf"
+      }
+    },
+    "member": "ChillLongCangKai_Regular.otf"
+  },
+  "chill-huo-fangkai": {
+    "url": "https://github.com/Warren2060/ChillMovableType/releases/download/HuoFangKaiv1.00/ChillHuoFangKai_F.zip",
+    "file": "chill-huo-fangkai-400.otf",
+    "member": "ChillHuoFangKai_F_Regular.otf",
+    "rfn": true,
+    "web": {
+      "400": {
+        "url": "https://github.com/Warren2060/ChillMovableType/releases/download/HuoFangKaiv1.00/ChillHuoFangKai_F.zip",
+        "file": "chill-huo-fangkai-400.otf",
+        "member": "ChillHuoFangKai_F_Regular.otf"
+      }
+    }
+  },
+  "chisuga-shotai": {
+    "url": "https://github.com/ChisugaMaeka/Chisuga-Shotai/releases/download/v0.2.12/ChisugaShotai_Regular0.2.12.1.ttf",
+    "file": "chisuga-shotai-400.ttf",
+    "web": {
+      "400": {
+        "url": "https://github.com/ChisugaMaeka/Chisuga-Shotai/releases/download/v0.2.12/ChisugaShotai_Regular0.2.12.1.ttf",
+        "file": "chisuga-shotai-400.ttf"
+      }
+    }
+  },
+  "sotyr-fangsong": {
+    "url": "https://raw.githubusercontent.com/Hulenkius/sotyr/main/fonts/SotyrFangsong-Regular.ttf",
+    "file": "sotyr-fangsong-400.ttf",
+    "web": {
+      "400": {
+        "url": "https://raw.githubusercontent.com/Hulenkius/sotyr/main/fonts/SotyrFangsong-Regular.ttf",
+        "file": "sotyr-fangsong-400.ttf"
+      }
+    }
+  },
+  "src-ming": {
+    "url": "https://github.com/MY1L/HanItalic/releases/download/SrcMing/SrcMing-VF.2.03.ttf",
+    "file": "src-ming-400.ttf",
+    "web": {
+      "400": {
+        "url": "https://github.com/MY1L/HanItalic/releases/download/SrcMing/SrcMing-VF.2.03.ttf",
+        "file": "src-ming-400.ttf",
+        "instance": {
+          "wght": 400
+        }
+      }
+    },
+    "instance": {
+      "wght": 400
+    }
+  },
+  "nano-quan-dasong": {
+    "url": "https://github.com/Hansha2011/NanoQyoanDaSong/releases/download/v2.1/1.ttf",
+    "file": "nano-quan-dasong-400.ttf",
+    "web": {
+      "400": {
+        "url": "https://github.com/Hansha2011/NanoQyoanDaSong/releases/download/v2.1/1.ttf",
+        "file": "nano-quan-dasong-400.ttf"
+      }
+    }
+  },
+  "nano-old-song": {
+    "url": "https://github.com/Hansha2011/NanoOldSong/releases/download/v1.3/NanoOldSongA-Regular.ttf",
+    "file": "nano-old-song-400.ttf",
+    "rfn": true,
+    "web": {
+      "400": {
+        "url": "https://github.com/Hansha2011/NanoOldSong/releases/download/v1.3/NanoOldSongA-Regular.ttf",
+        "file": "nano-old-song-400.ttf"
+      }
+    }
+  },
+  "usmcc-yuanjian-tecu": {
+    "url": "https://github.com/buwuzhengyedexiaoji/USMCCyuanjiantecu/releases/download/USMCC/USMCCyuanjiantecu.otf",
+    "file": "usmcc-yuanjian-tecu-400.otf",
+    "web": {
+      "400": {
+        "url": "https://github.com/buwuzhengyedexiaoji/USMCCyuanjiantecu/releases/download/USMCC/USMCCyuanjiantecu.otf",
+        "file": "usmcc-yuanjian-tecu-400.otf"
+      }
+    }
+  },
+  "daigo-minteu": {
+    "url": "https://unpkg.com/@fontpkg/daigo-minteu-a@20180304.0.0/DaigoMinteuA.ttf",
+    "file": "daigo-minteu-400.ttf",
+    "web": {
+      "400": {
+        "url": "https://unpkg.com/@fontpkg/daigo-minteu-a@20180304.0.0/DaigoMinteuA.ttf",
+        "file": "daigo-minteu-400.ttf"
+      }
+    }
+  },
+  "trw-ud-mincho": {
+    "url": "https://unpkg.com/@fontpkg/trw-ud-mincho@1.50.0/TRWUDMincho-Regular.ttf",
+    "file": "trw-ud-mincho-400.ttf",
+    "web": {
+      "400": {
+        "url": "https://unpkg.com/@fontpkg/trw-ud-mincho@1.50.0/TRWUDMincho-Regular.ttf",
+        "file": "trw-ud-mincho-400.ttf"
+      }
+    }
+  },
+  "mizuki-ming": {
+    "url": "https://github.com/MEE-Developers/Mizuki-Ming/releases/download/12.401/MizukiMing-Regular.ttf",
+    "file": "mizuki-ming-400.ttf",
+    "rfn": true,
+    "web": {
+      "400": {
+        "url": "https://github.com/MEE-Developers/Mizuki-Ming/releases/download/12.401/MizukiMing-Regular.ttf",
+        "file": "mizuki-ming-400.ttf"
+      }
+    }
+  },
+  "lorchin-sans": {
+    "url": "https://github.com/Losketch/LorchinSans/releases/download/V2.500/LorchinSansP0.ttf",
+    "file": "lorchin-sans-400.ttf",
+    "web": {
+      "400": {
+        "url": "https://github.com/Losketch/LorchinSans/releases/download/V2.500/LorchinSansP0.ttf",
+        "file": "lorchin-sans-400.ttf"
+      }
+    }
+  },
+  "monu-titl": {
+    "url": "https://github.com/MY1L/Monu/releases/download/Titl/MonuTitl-0.96Cond.ttf",
+    "file": "monu-titl-400.ttf",
+    "web": {
+      "400": {
+        "url": "https://github.com/MY1L/Monu/releases/download/Titl/MonuTitl-0.96Cond.ttf",
+        "file": "monu-titl-400.ttf"
+      }
+    }
+  },
+  "sthginkra": {
+    "url": "https://github.com/MY1L/HanItalic/releases/download/v9.1.4.3/Sthginkra.otf",
+    "file": "sthginkra-400.otf",
+    "web": {
+      "400": {
+        "url": "https://github.com/MY1L/HanItalic/releases/download/v9.1.4.3/Sthginkra.otf",
+        "file": "sthginkra-400.otf"
+      }
+    }
+  },
+  "howsenliu-fangrun": {
+    "url": "https://github.com/HowsenLiu/HowsenLiuFangrun/releases/download/v2.000/HowsenLiuFangrun-Static-TTF.zip",
+    "file": "howsenliu-fangrun-400.ttf",
+    "rfn": true,
+    "web": {
+      "400": {
+        "url": "https://github.com/HowsenLiu/HowsenLiuFangrun/releases/download/v2.000/HowsenLiuFangrun-Static-TTF.zip",
+        "file": "howsenliu-fangrun-400.ttf",
+        "member": "HowsenLiuFangrun-Regular.ttf"
+      }
+    },
+    "member": "HowsenLiuFangrun-Regular.ttf"
+  },
+  "howl-eqhi-sans": {
+    "url": "https://github.com/howlingFounts/EqHiSans/releases/download/v1.2.0/HowlingEqHiSans-Variable.zip",
+    "file": "howl-eqhi-sans-400.ttf",
+    "web": {
+      "400": {
+        "url": "https://github.com/howlingFounts/EqHiSans/releases/download/v1.2.0/HowlingEqHiSans-Variable.zip",
+        "file": "howl-eqhi-sans-400.ttf",
+        "member": "HowlingEqHiSans[wght,wdth].ttf",
+        "instance": {
+          "wght": 400,
+          "wdth": 100
+        }
+      }
+    },
+    "member": "HowlingEqHiSans[wght,wdth].ttf",
+    "instance": {
+      "wght": 400,
+      "wdth": 100
+    }
+  },
+  "chill-huo-gothic": {
+    "url": "https://github.com/Warren2060/ChillMovableType/releases/download/HuoGothicv0.100/ChillHuoGothic_F.zip",
+    "file": "chill-huo-gothic-700.otf",
+    "member": "ChillHuoGothic_F_Bold.otf",
+    "rfn": true,
+    "web": {
+      "700": {
+        "url": "https://github.com/Warren2060/ChillMovableType/releases/download/HuoGothicv0.100/ChillHuoGothic_F.zip",
+        "file": "chill-huo-gothic-700.otf",
+        "member": "ChillHuoGothic_F_Bold.otf"
+      }
+    }
+  },
+  "plix": {
+    "url": "https://raw.githubusercontent.com/cathree3/Plix/main/Plix%E6%94%B9%E5%90%8D%E3%80%8C%E6%99%AE%E5%88%A9%E4%B8%96%E3%80%8D%E5%8D%87%E7%B4%9Av1.2%EF%BC%88%E7%B4%B0%E7%9A%84%E9%83%A8%E5%88%86%EF%BC%89.zip",
+    "file": "plix-400.otf",
+    "web": {
+      "400": {
+        "url": "https://raw.githubusercontent.com/cathree3/Plix/main/Plix%E6%94%B9%E5%90%8D%E3%80%8C%E6%99%AE%E5%88%A9%E4%B8%96%E3%80%8D%E5%8D%87%E7%B4%9Av1.2%EF%BC%88%E7%B4%B0%E7%9A%84%E9%83%A8%E5%88%86%EF%BC%89.zip",
+        "file": "plix-400.otf",
+        "member": "Plix-regular-v1.2.otf"
+      }
+    },
+    "member": "Plix-regular-v1.2.otf"
+  },
+  "mizuki-gothic": {
+    "url": "https://github.com/MEE-Developers/Mizuki-Gothic/releases/download/1.002/MizukiGothic-Regular.ttf",
+    "file": "mizuki-gothic-400.ttf",
+    "rfn": true,
+    "web": {
+      "400": {
+        "url": "https://github.com/MEE-Developers/Mizuki-Gothic/releases/download/1.002/MizukiGothic-Regular.ttf",
+        "file": "mizuki-gothic-400.ttf"
+      }
+    }
+  },
+  "miorning-goupa-hei": {
+    "url": "https://github.com/miorning/miorning-goupahei/releases/download/v1.1.0/MiorningGoupaHei-v1.1.0-install.zip",
+    "file": "miorning-goupa-hei-400.ttf",
+    "member": "MiorningGoupaHei-Complete.ttc",
+    "ttcIndex": 0,
+    "web": {
+      "400": {
+        "url": "https://github.com/miorning/miorning-goupahei/releases/download/v1.1.0/MiorningGoupaHei-v1.1.0-install.zip",
+        "file": "miorning-goupa-hei-400.ttf",
+        "member": "MiorningGoupaHei-Complete.ttc",
+        "ttcIndex": 0
+      }
+    }
+  },
+  "concise-pixel-10": {
+    "url": "https://github.com/yzdnn/ConcisePixel-10/releases/download/v1.0.1/ConcisePixel-10-Regular.ttf",
+    "file": "concise-pixel-10-400.ttf",
+    "rfn": true,
+    "web": {
+      "400": {
+        "url": "https://github.com/yzdnn/ConcisePixel-10/releases/download/v1.0.1/ConcisePixel-10-Regular.ttf",
+        "file": "concise-pixel-10-400.ttf"
+      }
+    }
+  },
+  "renou-fangsong-16": {
+    "url": "https://github.com/yzdnn/RenOuFangSong-16/releases/download/v1.1.2/RenOuFangSong-16.ttf",
+    "file": "renou-fangsong-16-400.ttf",
+    "web": {
+      "400": {
+        "url": "https://github.com/yzdnn/RenOuFangSong-16/releases/download/v1.1.2/RenOuFangSong-16.ttf",
+        "file": "renou-fangsong-16-400.ttf"
+      }
+    }
+  },
+  "clfn-16x": {
+    "url": "https://github.com/DWNfonts/CLFN/releases/download/2.1/c16xcnr.ttf",
+    "file": "clfn-16x-400.ttf",
+    "web": {
+      "400": {
+        "url": "https://github.com/DWNfonts/CLFN/releases/download/2.1/c16xcnr.ttf",
+        "file": "clfn-16x-400.ttf"
+      }
+    }
+  },
+  "chusung": {
+    "url": "https://unpkg.com/@fontpkg/chusung@210529.0.0/Chusung-210529.ttf",
+    "file": "chusung-400.ttf",
+    "web": {
+      "400": {
+        "url": "https://unpkg.com/@fontpkg/chusung@210529.0.0/Chusung-210529.ttf",
+        "file": "chusung-400.ttf"
+      }
+    }
   }
 }

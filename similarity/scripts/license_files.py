@@ -61,6 +61,13 @@ def from_archive(url: str, member: str) -> str:
 # Fonts whose license is a statement on a web page or PDF, or a file inside a
 # download that scripts can't reach: a copy is kept in similarity/licenses/
 LOCAL = {
+    "nano-quan-dasong": "nano-quan-dasong.txt",
+    "genyo-gothic": "genyo-gothic.txt",
+    "genyo-min": "genyo-min.txt",
+    "jinzishe-zhenhao": "jinzishe-zhenhao.txt",
+    "jinzishe-dezheng": "jinzishe-dezheng.txt",
+    "jinzishe-bianzheng": "jinzishe-bianzheng.txt",
+    "vonwaon-bitmap": "vonwaon-bitmap.txt",
     "tsanger-bangshu": "tsanger.txt",
     "tsanger-xwz": "tsanger.txt",
     "huiwen-mincho": "huiwen-mincho.txt",

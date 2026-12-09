@@ -38,6 +38,9 @@ const STYLES: Record<string, string[]> = {
   圆体: ["圆"], yuanti: ["圆"],
   手写体: ["手写"], shouxie: ["手写"],
   像素字: ["像素"], 点阵字: ["像素"],
+  // Short or misspelt names of fonts we have (from searches that found nothing)
+  金社: ["金字社"], 青松: ["清松"], 尚古: ["尙古"], 尚古黑体: ["尙古黑"], 尚古明体: ["尙古明"],
+  思源柔黑: ["资源圆"], 源柔黑体: ["资源圆"],
 };
 
 const HAN = /[㐀-鿿豈-﫿]/;

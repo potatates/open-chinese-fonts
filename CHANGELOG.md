@@ -7,6 +7,16 @@ The short codes in brackets (like `efdfdf2`) are the matching git commits, for l
 ---
 
 ## 9 Dec 2026
+- **96 new fonts (282 → 378).**
+  - **11 fonts people searched for and found nothing** (from PostHog): 狮尾飞镖黑体, 喵块体, 金字社真好体 / 得正体 / 扁正体, 尙古黑体, 尙古明体, 源样黑体, 源样明体, 扇尾胄黑 16, 凤凰点阵体.
+  - **85 more free-for-commercial-use fonts** from a sweep of 猫啃网 and GitHub. Among them: 梦源黑体/宋体, 更纱黑体, IBM Plex Sans SC, the Gen 源 family (源泉圆体, 源流明体 and others), 昭源 HK fonts, 有爱黑体, 鼎猎 fonts, 寒蝉 fonts, 吸管体 and other handwriting fonts, and pixel fonts.
+  - New fonts come in their regular weight only, which keeps the site fast.
+  - New licence types shown: CC0 1.0, WTFPL, Eclipse Public License.
+- **Search shortcuts** for short or misspelt names of fonts we have: 金社, 青松, 尚古 (尙古), 思源柔黑 / 源柔黑体 (资源圆).
+- Behind the scenes:
+  - Font files now upload to R2 through an API key in `.env`, 48 at a time (about 50 s for 8,000 files).
+  - New script `similarity/scripts/drop_fonts.py` removes a font from the data files without reformatting them.
+  - Dropped after checking: 风楷 (shows traditional forms for simplified characters) and Hanzi-Pinyin (has pinyin only, no characters).
 - **Compare straight from 相似字体.** Each similar font has a 对比 checkbox; tick up to 3, then 对比所选 opens them side by side with the font you're looking at. Your pinned fonts are left as they are (adding or removing fonts on that 对比 page doesn't change them). PostHog records it as compare_opened_from_similar.
 
 ## 4 Dec 2026

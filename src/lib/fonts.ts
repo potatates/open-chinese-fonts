@@ -149,6 +149,21 @@ export const LICENSES: Record<string, { name: string; summary: string; commercia
     summary: "开源授权：可免费使用、修改与再发布；修改后的字体须同样以 GPL 发布。",
     commercial: "可以，免费商用；修改字体后须同样以 GPL 发布",
   },
+  "CC0-1.0": {
+    name: "CC0 1.0（公有领域贡献）",
+    summary: "作者放弃全部权利：可免费使用、修改与再发布，包括商用，无需署名。",
+    commercial: "可以，免费商用",
+  },
+  WTFPL: {
+    name: "WTFPL（随意公共许可证）",
+    summary: "作者放弃一切限制：可随意使用、修改与再发布，包括商用。",
+    commercial: "可以，免费商用",
+  },
+  "EPL-1.0": {
+    name: "Eclipse Public License 1.0",
+    summary: "开源授权：可免费使用、修改与再发布，包括商用；修改后不得沿用原商标名称。",
+    commercial: "可以，免费商用",
+  },
   "CC-BY-SA": {
     name: "CC BY-SA（署名—相同方式共享）",
     summary: "可免费使用、修改与再发布，包括商用；须署名，改作须以相同协议发布。",
