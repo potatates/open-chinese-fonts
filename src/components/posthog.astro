@@ -28,6 +28,15 @@ const apiHost = import.meta.env.PUBLIC_POSTHOG_HOST || "/ingest";
         disable_session_recording: true,
         disable_surveys: true,
         capture_exceptions: { capture_unhandled_errors: true, capture_unhandled_rejections: true },
+        // Skip errors from browser add-ons (crypto wallets) and from other sites'
+        // scripts ("Script error." hides the details), which we can't fix.
+        before_send: function (e) {
+          if (e && e.event === "$exception") {
+            var t = JSON.stringify((e.properties && e.properties.$exception_list) || "");
+            if (/Script error\.|ethereum/.test(t)) return null;
+          }
+          return e;
+        },
       });
     </script>
   )

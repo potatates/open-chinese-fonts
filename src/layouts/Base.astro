@@ -52,7 +52,9 @@ const shareImage = image ?? `${FONT_BASE || SITE_URL}/og/site.png`;
     <meta property="og:image:height" content="630" />
     <meta name="twitter:card" content="summary_large_image" />
     <link rel="sitemap" href="/sitemap-index.xml" />
-    {jsonLd && <script type="application/ld+json" set:html={JSON.stringify(jsonLd)} />}
+    {/* One block per item: Safari's page reader expects each block to be a
+         single object with "@context", and throws an error on a list. */}
+    {jsonLd && [jsonLd].flat().map((item) => <script type="application/ld+json" set:html={JSON.stringify(item)} />)}
     <!-- Site icon (made by scripts/make_favicons.py). Google's search results
          want a fixed-size image that's a multiple of 48 px, hence the PNG. -->
     <link rel="icon" href="/favicon.ico" sizes="48x48" />

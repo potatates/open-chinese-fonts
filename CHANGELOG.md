@@ -6,6 +6,10 @@ The short codes in brackets (like `efdfdf2`) are the matching git commits, for l
 
 ---
 
+## 14 Dec 2026
+- Behind the scenes: **fewer errors in Safari.** Safari's built-in page reader threw an error on most font pages and the home page (72 of the 90 errors PostHog logged since November), because the page info for Google was one list instead of separate items. Each item now has its own block; Google reads it the same way.
+- Behind the scenes: PostHog no longer logs errors we can't fix: a crypto-wallet browser add-on, and "Script error." from other sites' scripts.
+
 ## 9 Dec 2026
 - **96 new fonts (282 → 378).**
   - **11 fonts people searched for and found nothing** (from PostHog): 狮尾飞镖黑体, 喵块体, 金字社真好体 / 得正体 / 扁正体, 尙古黑体, 尙古明体, 源样黑体, 源样明体, 扇尾胄黑 16, 凤凰点阵体.
