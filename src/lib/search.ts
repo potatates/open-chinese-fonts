@@ -9,6 +9,8 @@
 //   1. the whole query as one piece (symbols and spaces removed)
 //   2. each word separately (a font must match every word)
 //   3. split at 和 / 与 / 、 / , / "/" …: fonts matching any of the parts
+//   4. weight words dropped ("寒蝉圆黑体 · 粗体", "思源黑体 Heavy"), and a
+//      trailing 体 ("霞鹜文楷体" finds 霞鹜文楷)
 import pinyinData from "../data/pinyin.json";
 import { searchText, type FontEntry } from "./fonts";
 
@@ -65,6 +67,22 @@ function tokenMatches(key: SearchKey, tok: string): boolean {
 
 const allWords = (key: SearchKey, words: string[]) => words.every((w) => tokenMatches(key, w));
 
+// Weight words: a whole word, or stuck to the end of a name ("思源黑体heavy")
+const WEIGHT_WORD =
+  /^(?:极细|特细|纤细|超细|细|细体|轻|轻体|常规|常规体|标准|正常|中等|中|中粗|半粗|粗|粗体|特粗|超粗|极粗|加粗|extra|ultra|semi|demi|thin|hairline|extralight|ultralight|light|regular|normal|book|medium|semibold|demibold|bold|extrabold|ultrabold|black|heavy|[1-9]00|w[1-9])$/;
+const WEIGHT_END =
+  /(?:极细|特细|细体|常规|中粗|半粗|粗体|特粗|超粗|极粗|加粗|thin|extralight|light|regular|medium|semibold|bold|extrabold|black|heavy)$/;
+
+const dropWeight = (w: string) => {
+  if (WEIGHT_WORD.test(w)) return "";
+  const t = w.replace(WEIGHT_END, "");
+  return t.length >= 2 ? t : w;
+};
+
+// The word, or the word without a trailing 体 ("霞鹜文楷体" → "霞鹜文楷")
+const looseMatches = (key: SearchKey, w: string) =>
+  tokenMatches(key, w) || (w.length > 2 && w.endsWith("体") && tokenMatches(key, w.slice(0, -1)));
+
 const words = (q: string) => q.toLowerCase().split(/[^\p{L}\p{N}]+/u).filter(Boolean);
 const parts = (q: string) => q.split(/[和与跟及、,，;；|/／+＋&]|\bvs\b|\bor\b/i).map((p) => p.trim()).filter(Boolean);
 
@@ -79,12 +97,14 @@ export function findMatches(keys: SearchKey[], query: string): boolean[] | null 
   };
   const w = words(query);
   const p = parts(query);
+  const loose = w.map(dropWeight).filter(Boolean);
   return (
     tryRule((k) => tokenMatches(k, whole)) ??
     (w.length > 1 ? tryRule((k) => allWords(k, w)) : null) ??
     (p.length > 1
       ? tryRule((k) => p.some((part) => tokenMatches(k, clean(part)) || allWords(k, words(part))))
       : null) ??
+    (loose.length ? tryRule((k) => loose.every((x) => looseMatches(k, x))) : null) ??
     keys.map(() => false)
   );
 }

@@ -7,6 +7,7 @@ The short codes in brackets (like `efdfdf2`) are the matching git commits, for l
 ---
 
 ## 14 Dec 2026
+- **Search ignores weight words.** "寒蝉圆黑体 · 粗体", "思源黑体 Heavy" and "阿里妈妈数黑体 700" now find the font; so does a name with an extra 体 ("霞鹜文楷体" finds 霞鹜文楷). People often search this way after a chatbot names a font in a given weight.
 - Behind the scenes: **fewer errors in Safari.** Safari's built-in page reader threw an error on most font pages and the home page (72 of the 90 errors PostHog logged since November), because the page info for Google was one list instead of separate items. Each item now has its own block; Google reads it the same way.
 - Behind the scenes: PostHog no longer logs errors we can't fix: a crypto-wallet browser add-on, and "Script error." from other sites' scripts.
 
