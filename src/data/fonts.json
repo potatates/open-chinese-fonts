@@ -9141,5 +9141,53 @@
         "400": "/fonts/chusung/400/result.css"
       }
     }
+  },
+  {
+    "id": "swei-marker-leg",
+    "name": { "zh": "狮尾麦腿黑体", "en": "Swei Marker Leg" },
+    "category": "hei",
+    "alsoIn": ["display"],
+    "tags": [],
+    "weights": [400],
+    "variants": [],
+    "designer": "max32002（姚俊宇）",
+    "foundry": null,
+    "year": 2020,
+    "license": { "id": "OFL-1.1", "url": "https://github.com/max32002/swei-marker-leg/blob/master/SIL_Open_Font_License_1.1.txt" },
+    "source": {
+      "homepage": "https://github.com/max32002/swei-marker-leg",
+      "download": "https://github.com/max32002/swei-marker-leg"
+    },
+    "webfont": {
+      "provider": "css",
+      "family": "Swei Marker Leg",
+      "css": {
+        "400": "/fonts/swei-marker-leg/400/result.css"
+      }
+    }
+  },
+  {
+    "id": "gongxifacai-wuxia",
+    "name": { "zh": "龚禧发财武侠体", "en": "GongXiFaCai Wuxia" },
+    "category": "handwriting",
+    "alsoIn": ["display"],
+    "tags": ["brush"],
+    "weights": [400],
+    "variants": [],
+    "designer": "龚禧发财",
+    "foundry": null,
+    "year": 2026,
+    "license": { "id": "OFL-1.1", "url": "https://github.com/GJH15344405335/gongxifacai-wuxia-font/blob/HEAD/OFL.txt" },
+    "source": {
+      "homepage": "https://github.com/GJH15344405335/gongxifacai-wuxia-font",
+      "download": "https://github.com/GJH15344405335/gongxifacai-wuxia-font/releases"
+    },
+    "webfont": {
+      "provider": "css",
+      "family": "GongXiFaCai Wuxia",
+      "css": {
+        "400": "/fonts/gongxifacai-wuxia/400/result.css"
+      }
+    }
   }
 ]

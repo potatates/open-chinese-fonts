@@ -379,7 +379,9 @@
     "concise-pixel-10": "2913536-1796848783",
     "renou-fangsong-16": "4710796-1796848783",
     "clfn-16x": "3083136-1796848783",
-    "chusung": "1858536-1796848783"
+    "chusung": "1858536-1796848783",
+    "swei-marker-leg": "18800700-1798028500",
+    "gongxifacai-wuxia": "99559344-1798028501"
   },
   "noto-sans-sc": {
     "terminal": 0.0454,
@@ -4916,5 +4918,29 @@
     "density": 0.3929,
     "footprint": 0.96332,
     "roundness": -7.61694
+  },
+  "swei-marker-leg": {
+    "terminal": 0.04263,
+    "hv": 0.05467,
+    "modulation": 0.23924,
+    "aspect": 0.99119,
+    "tilt": 0.83007,
+    "weight": 0.07254,
+    "contrast": 0.1175,
+    "density": 0.33715,
+    "footprint": 0.88392,
+    "roundness": -2.13463
+  },
+  "gongxifacai-wuxia": {
+    "terminal": 0.7173,
+    "hv": 0.07328,
+    "modulation": 2.71798,
+    "aspect": 0.93165,
+    "tilt": 10.67554,
+    "weight": 0.03076,
+    "contrast": 2.21882,
+    "density": 0.34434,
+    "footprint": 0.83281,
+    "roundness": -14.20267
   }
 }

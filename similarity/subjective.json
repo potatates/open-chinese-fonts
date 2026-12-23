@@ -383,5 +383,7 @@
   "concise-pixel-10": {"formality": 0.3, "quirkiness": 0.7, "display": 0.7, "why": "Chunky 10px pixel font; retro game look."},
   "renou-fangsong-16": {"formality": 0.4, "quirkiness": 0.65, "display": 0.6, "why": "16px pixel 仿宋; retro game and old screen look."},
   "clfn-16x": {"formality": 0.4, "quirkiness": 0.65, "display": 0.6, "why": "Light 16px pixel 黑; retro screen look."},
-  "chusung": {"formality": 0.35, "quirkiness": 0.7, "display": 0.75, "why": "Heavy 16px pixel 宋; bold retro game look."}
+  "chusung": {"formality": 0.35, "quirkiness": 0.7, "display": 0.75, "why": "Heavy 16px pixel 宋; bold retro game look."},
+  "swei-marker-leg": {"formality": 0.7, "quirkiness": 0.25, "display": 0.35, "why": "Neat marker sans like 狮尾麦克黑体, with slanted feet on the verticals."},
+  "gongxifacai-wuxia": {"formality": 0.25, "quirkiness": 0.65, "display": 0.95, "why": "Heavy 行楷 brush with dry-brush streaks and ragged edges; martial-arts film titles.", "hand": 0.95}
 }
